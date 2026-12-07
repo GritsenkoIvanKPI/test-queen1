@@ -37,6 +37,24 @@ for (const name of [...top, 'assets', 'robots.txt', 'favicon.ico', 'apple-touch-
   fs.cpSync(path.join(ROOT, name), path.join(OUT, name), { recursive: true, filter: (src) => !/\.DS_Store$/.test(src) });
 }
 
+// Leave out photos and files that no page, style or script refers to (e.g. images replaced in the admin)
+const texts = [], assets = [];
+(function walk(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const p = path.join(dir, e.name);
+    if (e.isDirectory()) walk(p);
+    else {
+      const rel = path.relative(OUT, p).split(path.sep).join('/');
+      if (rel.startsWith('assets/')) assets.push(rel);
+      if (/\.(html|css|js|xml|webmanifest)$/.test(e.name)) texts.push(fs.readFileSync(p, 'utf8'));
+    }
+  }
+})(OUT);
+const used = texts.join('\n');
+const unused = assets.filter((rel) => !used.includes('/' + rel));
+for (const rel of unused) fs.rmSync(path.join(OUT, rel));
+if (unused.length) console.log(`Left out ${unused.length} unused files.`);
+
 // 4. Server part
 fs.cpSync(path.join(ROOT, 'hosting', '.htaccess'), path.join(OUT, '.htaccess'));
 fs.mkdirSync(path.join(OUT, 'api'), { recursive: true });
