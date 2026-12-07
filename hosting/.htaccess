@@ -1,0 +1,63 @@
+# QUEEN Fashion Group — Apache settings for the hosting (ukraine.com.ua)
+
+Options -Indexes
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+ErrorDocument 403 /404.html
+AddDefaultCharset utf-8
+AddType application/manifest+json .webmanifest
+AddType text/javascript .js .mjs
+AddType application/xml .xml
+AddType video/mp4 .mp4
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # www.queen-dress.com → queen-dress.com (one address for search engines)
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+  # /index.html → / (old links and duplicates in search)
+  RewriteCond %{THE_REQUEST} \s/+((?:[^\s?]*/)?)index\.html[\s?] [NC]
+  RewriteRule ^ /%1 [R=301,L,NE]
+
+  # Hidden files and folders are never served (except Let's Encrypt checks)
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+  RewriteRule (^|/)\. - [F,L]
+
+  # The contact form posts to /api/lead
+  RewriteRule ^api/lead/?$ api/lead.php [L,QSA]
+</IfModule>
+
+# Keys, notes and archives are never served
+<FilesMatch "(?i)^(config(\.example)?\.php|.*\.(md|log|bak|old|orig|sql|zip|tar|gz|sh|lock|ini|env))$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+
+  # Photos, video and icons: cache for 30 days; styles and scripts: 1 hour; pages: always check for updates
+  <FilesMatch "\.(jpe?g|png|webp|svg|ico|mp4|woff2?)$">
+    Header set Cache-Control "public, max-age=2592000, stale-while-revalidate=86400"
+  </FilesMatch>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=3600, stale-while-revalidate=604800"
+  </FilesMatch>
+  <FilesMatch "\.(html|xml|webmanifest)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/xml application/manifest+json image/svg+xml text/plain
+</IfModule>

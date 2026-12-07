@@ -15,3 +15,7 @@ Queen dress бриф.txt
 /2750.jpg
 /DSC_2779.jpg
 /nivera.jpg
+
+# files for the hosting (built by build-hosting.mjs; config.php holds keys)
+Hosting upload/
+hosting/api/config.php

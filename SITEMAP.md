@@ -56,3 +56,10 @@ Generated automatically by `node build.mjs` and by every publish from the admin:
 - **Favicons:** `favicon.ico`, `assets/icons/favicon.svg`, `apple-touch-icon.png`, `site.webmanifest` (icons drawn from the logo's Q).
 - **Preview domain:** `*.vercel.app` is sent `noindex`, so only the real domain gets indexed. `SITE_URL` in `lib/render.mjs` must match the final domain.
 - **Base CSS:** `assets/css/base.css` is the reset Tailwind generated, saved as a file; the Tailwind CDN script is no longer loaded (faster first paint).
+
+## Hosting (ukraine.com.ua) and website requests
+
+- `node build-hosting.mjs` → `Hosting upload/public_html/` and `queen-site.zip`: the whole site plus `.htaccess` and `api/lead.php`. Upload and unpack into the site's root folder.
+- The contact form sends requests to Telegram through `api/lead.php`; keys go in `api/config.php` on the hosting (never in git). Setup and checks: `TELEGRAM_SETUP.md`.
+- Server sources live in `hosting/` (`.htaccess`, `api/lead.php`, `api/config.example.php`).
+- The admin panel is not part of the upload: publishing from it needs Node.js (Vercel + GitHub), which PHP hosting does not run.

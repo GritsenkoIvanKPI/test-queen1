@@ -1,15 +1,11 @@
 // Generates every page of the site from data/*.json using the shared templates in lib/render.mjs.
 // Usage: node build.mjs
 // The admin panel (/admin) publishes the same output through api/publish.js.
-import { readFileSync, writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, rmSync, existsSync, readdirSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { createSite, GENERATED_DIRS } from './lib/render.mjs';
-
-const read = (f) => JSON.parse(readFileSync(`data/${f}.json`, 'utf8'));
-export const loadData = () => ({
-  brands: read('brands'), models: read('models'), collections: read('collections'), posts: read('posts'), site: read('site'),
-  translations: read('translations'),
-});
+import { loadData } from './lib/data.mjs';
+export { loadData };
 
 const pages = createSite(loadData()).pages();
 const files = new Set(pages.map((p) => p.file));

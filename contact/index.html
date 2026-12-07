@@ -193,13 +193,21 @@
           <div class="picks__list"><label class="pick"><input type="checkbox" name="brands" value="Queen"><span>Queen</span></label><label class="pick"><input type="checkbox" name="brands" value="Elle"><span>Elle</span></label><label class="pick"><input type="checkbox" name="brands" value="Eleonora"><span>Eleonora</span></label><label class="pick"><input type="checkbox" name="brands" value="Atelier Lorenzo Ricci"><span>Atelier Lorenzo Ricci</span></label><label class="pick"><input type="checkbox" name="brands" value="Velina"><span>Velina</span></label><label class="pick"><input type="checkbox" name="brands" value="Nivera"><span>Nivera</span></label><label class="pick"><input type="checkbox" name="brands" value="TVOYA"><span>TVOYA</span></label></div>
         </fieldset>
         <label class="field field--wide"><span>Message</span><textarea name="message" rows="4"></textarea></label>
+        <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="consent"><input type="checkbox" name="consent" required><span>I agree to the processing of my personal data to answer this request, as described in the <a class="u-link" href="/privacy/">privacy policy</a>. *</span></label>
         <p class="form__error" id="formError" role="alert" hidden></p>
         <button class="btn" type="submit" data-label="Send request"><span>Send request</span></button>
+        <div class="form__fail" id="formFail" role="alert" hidden>
+          <p class="form__error" data-fail-text>We could not send your request. Please send it by e-mail or WhatsApp — the text is already filled in.</p>
+          <div class="form__fallback">
+            <a class="btn btn--sm" data-fail-mail href="mailto:managerqueen1@gmail.com" data-label="Send by e-mail"><span>Send by e-mail</span></a>
+            <a class="link" data-fail-wa href="https://wa.me/48514732941" target="_blank" rel="noopener">Send via WhatsApp</a>
+          </div>
+        </div>
       </form>
       <div class="form-done" id="formDone" hidden tabindex="-1">
         <h2 class="h2">Thank you</h2>
-        <p class="text">Your email app has opened with the request ready to send. If it didn't, write to us at <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a> or call <a class="u-link" href="tel:+48514732941">+48 514 732 941</a>.</p>
+        <p class="text">Your request has been sent. A manager will contact you within one business day. If it is urgent, call <a class="u-link" href="tel:+48514732941">+48 514 732 941</a> or write to <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a>.</p>
         <a class="link" href="/catalogue/">Browse the catalogue</a>
       </div>
     </div>
@@ -275,7 +283,7 @@
 </footer>
 
 <script src="/assets/js/site.js"></script>
-<script>window.CONTACT_T = {"seoTitle":"Contacts — wholesale wedding dress enquiries | QUEEN Fashion Group","seoDesc":"Contact QUEEN Fashion Group: wholesale enquiries, managers for the Polish, German and Italian markets, office in Kraków.","name":"Name *","salon":"Salon or company *","email":"E-mail *","phone":"Phone","country":"Country *","brandsLegend":"Brands you are interested in","message":"Message","consent":"I agree to the processing of my personal data to answer this request, as described in the {link}. *","consentLink":"privacy policy","send":"Send request","thanks":"Thank you","thanksText":"Your email app has opened with the request ready to send. If it didn't, write to us at {email} or call {phone}.","browse":"Browse the catalogue","stripAria":"Dresses from our brands","errName":"Please enter your name.","errSalon":"Please enter your salon or company.","errEmail":"Please enter your e-mail.","errEmailBad":"Please check your e-mail address.","errCountry":"Please enter your country.","errConsent":"Please agree to the processing of your data.","mailSubject":"Wholesale enquiry — {company}","mailName":"Name","mailSalon":"Salon / company","mailCountry":"Country","mailEmail":"E-mail","mailPhone":"Phone","mailBrands":"Brands","priceRequest":"Price request: {model}"};</script>
+<script>window.CONTACT_T = {"seoTitle":"Contacts — wholesale wedding dress enquiries | QUEEN Fashion Group","seoDesc":"Contact QUEEN Fashion Group: wholesale enquiries, managers for the Polish, German and Italian markets, office in Kraków.","name":"Name *","salon":"Salon or company *","email":"E-mail *","phone":"Phone","country":"Country *","brandsLegend":"Brands you are interested in","message":"Message","consent":"I agree to the processing of my personal data to answer this request, as described in the {link}. *","consentLink":"privacy policy","send":"Send request","thanks":"Thank you","thanksText":"Your request has been sent. A manager will contact you within one business day. If it is urgent, call {phone} or write to {email}.","sending":"Sending…","failText":"We could not send your request. Please send it by e-mail or WhatsApp — the text is already filled in.","tooMany":"Too many requests from your connection. Please try again in a few minutes, or send it by e-mail.","sendByEmail":"Send by e-mail","sendByWhatsApp":"Send via WhatsApp","browse":"Browse the catalogue","stripAria":"Dresses from our brands","errName":"Please enter your name.","errSalon":"Please enter your salon or company.","errEmail":"Please enter your e-mail.","errEmailBad":"Please check your e-mail address.","errCountry":"Please enter your country.","errConsent":"Please agree to the processing of your data.","mailSubject":"Wholesale enquiry — {company}","mailName":"Name","mailSalon":"Salon / company","mailCountry":"Country","mailEmail":"E-mail","mailPhone":"Phone","mailBrands":"Brands","priceRequest":"Price request: {model}"};</script>
 <script src="/assets/js/contact.js"></script>
 </body>
 </html>

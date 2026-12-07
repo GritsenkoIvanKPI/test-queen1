@@ -193,13 +193,21 @@
           <div class="picks__list"><label class="pick"><input type="checkbox" name="brands" value="Queen"><span>Queen</span></label><label class="pick"><input type="checkbox" name="brands" value="Elle"><span>Elle</span></label><label class="pick"><input type="checkbox" name="brands" value="Eleonora"><span>Eleonora</span></label><label class="pick"><input type="checkbox" name="brands" value="Atelier Lorenzo Ricci"><span>Atelier Lorenzo Ricci</span></label><label class="pick"><input type="checkbox" name="brands" value="Velina"><span>Velina</span></label><label class="pick"><input type="checkbox" name="brands" value="Nivera"><span>Nivera</span></label><label class="pick"><input type="checkbox" name="brands" value="TVOYA"><span>TVOYA</span></label></div>
         </fieldset>
         <label class="field field--wide"><span>Wiadomość</span><textarea name="message" rows="4"></textarea></label>
+        <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="consent"><input type="checkbox" name="consent" required><span>Wyrażam zgodę na przetwarzanie moich danych osobowych w celu odpowiedzi na to zapytanie, zgodnie z <a class="u-link" href="/pl/privacy/">polityką prywatności</a>. *</span></label>
         <p class="form__error" id="formError" role="alert" hidden></p>
         <button class="btn" type="submit" data-label="Wyślij zapytanie"><span>Wyślij zapytanie</span></button>
+        <div class="form__fail" id="formFail" role="alert" hidden>
+          <p class="form__error" data-fail-text>Nie udało się wysłać zapytania. Prosimy wysłać je e-mailem lub przez WhatsApp — treść jest już uzupełniona.</p>
+          <div class="form__fallback">
+            <a class="btn btn--sm" data-fail-mail href="mailto:managerqueen1@gmail.com" data-label="Wyślij e-mailem"><span>Wyślij e-mailem</span></a>
+            <a class="link" data-fail-wa href="https://wa.me/48514732941" target="_blank" rel="noopener">Wyślij przez WhatsApp</a>
+          </div>
+        </div>
       </form>
       <div class="form-done" id="formDone" hidden tabindex="-1">
         <h2 class="h2">Dziękujemy</h2>
-        <p class="text">Otworzyła się aplikacja pocztowa z gotowym zapytaniem. Jeśli tak się nie stało, prosimy o wiadomość na <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a> lub telefon pod numer <a class="u-link" href="tel:+48514732941">+48 514 732 941</a>.</p>
+        <p class="text">Zapytanie zostało wysłane. Menedżer skontaktuje się z Państwem w ciągu jednego dnia roboczego. W pilnych sprawach prosimy dzwonić pod numer <a class="u-link" href="tel:+48514732941">+48 514 732 941</a> lub pisać na <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a>.</p>
         <a class="link" href="/pl/catalogue/">Przeglądaj katalog</a>
       </div>
     </div>
@@ -275,7 +283,7 @@
 </footer>
 
 <script src="/assets/js/site.js"></script>
-<script>window.CONTACT_T = {"seoTitle":"Kontakt — hurtowe zamówienia sukien ślubnych | QUEEN Fashion Group","seoDesc":"Kontakt z QUEEN Fashion Group: zapytania hurtowe, menedżerowie rynku polskiego, niemieckiego i włoskiego, biuro w Krakowie.","name":"Imię i nazwisko *","salon":"Salon lub firma *","email":"E-mail *","phone":"Telefon","country":"Kraj *","brandsLegend":"Marki, którymi są Państwo zainteresowani","message":"Wiadomość","consent":"Wyrażam zgodę na przetwarzanie moich danych osobowych w celu odpowiedzi na to zapytanie, zgodnie z {link}. *","consentLink":"polityką prywatności","send":"Wyślij zapytanie","thanks":"Dziękujemy","thanksText":"Otworzyła się aplikacja pocztowa z gotowym zapytaniem. Jeśli tak się nie stało, prosimy o wiadomość na {email} lub telefon pod numer {phone}.","browse":"Przeglądaj katalog","stripAria":"Suknie naszych marek","errName":"Prosimy podać imię i nazwisko.","errSalon":"Prosimy podać nazwę salonu lub firmy.","errEmail":"Prosimy podać adres e-mail.","errEmailBad":"Prosimy sprawdzić adres e-mail.","errCountry":"Prosimy podać kraj.","errConsent":"Prosimy o zgodę na przetwarzanie danych.","mailSubject":"Zapytanie hurtowe — {company}","mailName":"Imię i nazwisko","mailSalon":"Salon / firma","mailCountry":"Kraj","mailEmail":"E-mail","mailPhone":"Telefon","mailBrands":"Marki","priceRequest":"Zapytanie o cenę: {model}"};</script>
+<script>window.CONTACT_T = {"seoTitle":"Kontakt — hurtowe zamówienia sukien ślubnych | QUEEN Fashion Group","seoDesc":"Kontakt z QUEEN Fashion Group: zapytania hurtowe, menedżerowie rynku polskiego, niemieckiego i włoskiego, biuro w Krakowie.","name":"Imię i nazwisko *","salon":"Salon lub firma *","email":"E-mail *","phone":"Telefon","country":"Kraj *","brandsLegend":"Marki, którymi są Państwo zainteresowani","message":"Wiadomość","consent":"Wyrażam zgodę na przetwarzanie moich danych osobowych w celu odpowiedzi na to zapytanie, zgodnie z {link}. *","consentLink":"polityką prywatności","send":"Wyślij zapytanie","thanks":"Dziękujemy","thanksText":"Zapytanie zostało wysłane. Menedżer skontaktuje się z Państwem w ciągu jednego dnia roboczego. W pilnych sprawach prosimy dzwonić pod numer {phone} lub pisać na {email}.","sending":"Wysyłanie…","failText":"Nie udało się wysłać zapytania. Prosimy wysłać je e-mailem lub przez WhatsApp — treść jest już uzupełniona.","tooMany":"Zbyt wiele zapytań z Państwa połączenia. Prosimy spróbować za kilka minut lub wysłać je e-mailem.","sendByEmail":"Wyślij e-mailem","sendByWhatsApp":"Wyślij przez WhatsApp","browse":"Przeglądaj katalog","stripAria":"Suknie naszych marek","errName":"Prosimy podać imię i nazwisko.","errSalon":"Prosimy podać nazwę salonu lub firmy.","errEmail":"Prosimy podać adres e-mail.","errEmailBad":"Prosimy sprawdzić adres e-mail.","errCountry":"Prosimy podać kraj.","errConsent":"Prosimy o zgodę na przetwarzanie danych.","mailSubject":"Zapytanie hurtowe — {company}","mailName":"Imię i nazwisko","mailSalon":"Salon / firma","mailCountry":"Kraj","mailEmail":"E-mail","mailPhone":"Telefon","mailBrands":"Marki","priceRequest":"Zapytanie o cenę: {model}"};</script>
 <script src="/assets/js/contact.js"></script>
 </body>
 </html>

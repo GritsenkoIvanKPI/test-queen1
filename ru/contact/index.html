@@ -193,13 +193,21 @@
           <div class="picks__list"><label class="pick"><input type="checkbox" name="brands" value="Queen"><span>Queen</span></label><label class="pick"><input type="checkbox" name="brands" value="Elle"><span>Elle</span></label><label class="pick"><input type="checkbox" name="brands" value="Eleonora"><span>Eleonora</span></label><label class="pick"><input type="checkbox" name="brands" value="Atelier Lorenzo Ricci"><span>Atelier Lorenzo Ricci</span></label><label class="pick"><input type="checkbox" name="brands" value="Velina"><span>Velina</span></label><label class="pick"><input type="checkbox" name="brands" value="Nivera"><span>Nivera</span></label><label class="pick"><input type="checkbox" name="brands" value="TVOYA"><span>TVOYA</span></label></div>
         </fieldset>
         <label class="field field--wide"><span>Сообщение</span><textarea name="message" rows="4"></textarea></label>
+        <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="consent"><input type="checkbox" name="consent" required><span>Я согласен(на) на обработку моих персональных данных для ответа на запрос в соответствии с <a class="u-link" href="/ru/privacy/">политикой конфиденциальности</a>. *</span></label>
         <p class="form__error" id="formError" role="alert" hidden></p>
         <button class="btn" type="submit" data-label="Отправить запрос"><span>Отправить запрос</span></button>
+        <div class="form__fail" id="formFail" role="alert" hidden>
+          <p class="form__error" data-fail-text>Не удалось отправить запрос. Пожалуйста, отправьте его по e-mail или в WhatsApp — текст уже заполнен.</p>
+          <div class="form__fallback">
+            <a class="btn btn--sm" data-fail-mail href="mailto:managerqueen1@gmail.com" data-label="Отправить по e-mail"><span>Отправить по e-mail</span></a>
+            <a class="link" data-fail-wa href="https://wa.me/48514732941" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+          </div>
+        </div>
       </form>
       <div class="form-done" id="formDone" hidden tabindex="-1">
         <h2 class="h2">Спасибо</h2>
-        <p class="text">Открылось Ваше почтовое приложение с готовым запросом. Если этого не произошло, напишите нам на <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a> или позвоните по номеру <a class="u-link" href="tel:+48514732941">+48 514 732 941</a>.</p>
+        <p class="text">Ваш запрос отправлен. Менеджер свяжется с Вами в течение одного рабочего дня. Если вопрос срочный, позвоните по номеру <a class="u-link" href="tel:+48514732941">+48 514 732 941</a> или напишите на <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a>.</p>
         <a class="link" href="/ru/catalogue/">Смотреть каталог</a>
       </div>
     </div>
@@ -275,7 +283,7 @@
 </footer>
 
 <script src="/assets/js/site.js"></script>
-<script>window.CONTACT_T = {"seoTitle":"Контакты — оптовые заказы свадебных платьев | QUEEN Fashion Group","seoDesc":"Контакты QUEEN Fashion Group: оптовые запросы, менеджеры для рынков Польши, Германии и Италии, офис в Кракове.","name":"Имя *","salon":"Салон или компания *","email":"E-mail *","phone":"Телефон","country":"Страна *","brandsLegend":"Интересующие бренды","message":"Сообщение","consent":"Я согласен(на) на обработку моих персональных данных для ответа на запрос в соответствии с {link}. *","consentLink":"политикой конфиденциальности","send":"Отправить запрос","thanks":"Спасибо","thanksText":"Открылось Ваше почтовое приложение с готовым запросом. Если этого не произошло, напишите нам на {email} или позвоните по номеру {phone}.","browse":"Смотреть каталог","stripAria":"Платья наших брендов","errName":"Пожалуйста, укажите имя.","errSalon":"Пожалуйста, укажите салон или компанию.","errEmail":"Пожалуйста, укажите e-mail.","errEmailBad":"Пожалуйста, проверьте адрес e-mail.","errCountry":"Пожалуйста, укажите страну.","errConsent":"Пожалуйста, подтвердите согласие на обработку данных.","mailSubject":"Оптовый запрос — {company}","mailName":"Имя","mailSalon":"Салон / компания","mailCountry":"Страна","mailEmail":"E-mail","mailPhone":"Телефон","mailBrands":"Бренды","priceRequest":"Запрос цены: {model}"};</script>
+<script>window.CONTACT_T = {"seoTitle":"Контакты — оптовые заказы свадебных платьев | QUEEN Fashion Group","seoDesc":"Контакты QUEEN Fashion Group: оптовые запросы, менеджеры для рынков Польши, Германии и Италии, офис в Кракове.","name":"Имя *","salon":"Салон или компания *","email":"E-mail *","phone":"Телефон","country":"Страна *","brandsLegend":"Интересующие бренды","message":"Сообщение","consent":"Я согласен(на) на обработку моих персональных данных для ответа на запрос в соответствии с {link}. *","consentLink":"политикой конфиденциальности","send":"Отправить запрос","thanks":"Спасибо","thanksText":"Ваш запрос отправлен. Менеджер свяжется с Вами в течение одного рабочего дня. Если вопрос срочный, позвоните по номеру {phone} или напишите на {email}.","sending":"Отправка…","failText":"Не удалось отправить запрос. Пожалуйста, отправьте его по e-mail или в WhatsApp — текст уже заполнен.","tooMany":"Слишком много запросов с Вашего подключения. Попробуйте через несколько минут или отправьте запрос по e-mail.","sendByEmail":"Отправить по e-mail","sendByWhatsApp":"Отправить в WhatsApp","browse":"Смотреть каталог","stripAria":"Платья наших брендов","errName":"Пожалуйста, укажите имя.","errSalon":"Пожалуйста, укажите салон или компанию.","errEmail":"Пожалуйста, укажите e-mail.","errEmailBad":"Пожалуйста, проверьте адрес e-mail.","errCountry":"Пожалуйста, укажите страну.","errConsent":"Пожалуйста, подтвердите согласие на обработку данных.","mailSubject":"Оптовый запрос — {company}","mailName":"Имя","mailSalon":"Салон / компания","mailCountry":"Страна","mailEmail":"E-mail","mailPhone":"Телефон","mailBrands":"Бренды","priceRequest":"Запрос цены: {model}"};</script>
 <script src="/assets/js/contact.js"></script>
 </body>
 </html>

@@ -194,13 +194,21 @@
           <div class="picks__list"><label class="pick"><input type="checkbox" name="brands" value="Queen"><span>Queen</span></label><label class="pick"><input type="checkbox" name="brands" value="Elle"><span>Elle</span></label><label class="pick"><input type="checkbox" name="brands" value="Eleonora"><span>Eleonora</span></label><label class="pick"><input type="checkbox" name="brands" value="Atelier Lorenzo Ricci"><span>Atelier Lorenzo Ricci</span></label><label class="pick"><input type="checkbox" name="brands" value="Velina"><span>Velina</span></label><label class="pick"><input type="checkbox" name="brands" value="Nivera"><span>Nivera</span></label><label class="pick"><input type="checkbox" name="brands" value="TVOYA"><span>TVOYA</span></label></div>
         </fieldset>
         <label class="field field--wide"><span>Μήνυμα</span><textarea name="message" rows="4"></textarea></label>
+        <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="consent"><input type="checkbox" name="consent" required><span>Συναινώ στην επεξεργασία των προσωπικών μου δεδομένων για την απάντηση σε αυτό το αίτημα, όπως περιγράφεται στην <a class="u-link" href="/el/privacy/">πολιτική απορρήτου</a>. *</span></label>
         <p class="form__error" id="formError" role="alert" hidden></p>
         <button class="btn" type="submit" data-label="Αποστολή αιτήματος"><span>Αποστολή αιτήματος</span></button>
+        <div class="form__fail" id="formFail" role="alert" hidden>
+          <p class="form__error" data-fail-text>Δεν ήταν δυνατή η αποστολή του αιτήματος. Στείλτε το με e-mail ή WhatsApp — το κείμενο είναι ήδη συμπληρωμένο.</p>
+          <div class="form__fallback">
+            <a class="btn btn--sm" data-fail-mail href="mailto:managerqueen1@gmail.com" data-label="Αποστολή με e-mail"><span>Αποστολή με e-mail</span></a>
+            <a class="link" data-fail-wa href="https://wa.me/48514732941" target="_blank" rel="noopener">Αποστολή μέσω WhatsApp</a>
+          </div>
+        </div>
       </form>
       <div class="form-done" id="formDone" hidden tabindex="-1">
         <h2 class="h2">Σας ευχαριστούμε</h2>
-        <p class="text">Η εφαρμογή e-mail άνοιξε με το αίτημα έτοιμο προς αποστολή. Αν δεν άνοιξε, γράψτε μας στο <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a> ή καλέστε στο <a class="u-link" href="tel:+48514732941">+48 514 732 941</a>.</p>
+        <p class="text">Το αίτημά σας εστάλη. Μια υπεύθυνη θα επικοινωνήσει μαζί σας εντός μίας εργάσιμης ημέρας. Για επείγοντα, καλέστε στο <a class="u-link" href="tel:+48514732941">+48 514 732 941</a> ή γράψτε στο <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a>.</p>
         <a class="link" href="/el/catalogue/">Δείτε τον κατάλογο</a>
       </div>
     </div>
@@ -276,7 +284,7 @@
 </footer>
 
 <script src="/assets/js/site.js"></script>
-<script>window.CONTACT_T = {"seoTitle":"Επικοινωνία — χονδρική νυφικών | QUEEN Fashion Group","seoDesc":"Επικοινωνήστε με την QUEEN Fashion Group: αιτήματα χονδρικής, managers για την πολωνική, τη γερμανική και την ιταλική αγορά, γραφείο στην Κρακοβία.","name":"Όνομα *","salon":"Κατάστημα ή εταιρεία *","email":"E-mail *","phone":"Τηλέφωνο","country":"Χώρα *","brandsLegend":"Brands που σας ενδιαφέρουν","message":"Μήνυμα","consent":"Συναινώ στην επεξεργασία των προσωπικών μου δεδομένων για την απάντηση σε αυτό το αίτημα, όπως περιγράφεται στην {link}. *","consentLink":"πολιτική απορρήτου","send":"Αποστολή αιτήματος","thanks":"Σας ευχαριστούμε","thanksText":"Η εφαρμογή e-mail άνοιξε με το αίτημα έτοιμο προς αποστολή. Αν δεν άνοιξε, γράψτε μας στο {email} ή καλέστε στο {phone}.","browse":"Δείτε τον κατάλογο","stripAria":"Νυφικά από τα brands μας","errName":"Παρακαλούμε εισαγάγετε το όνομά σας.","errSalon":"Παρακαλούμε εισαγάγετε το κατάστημα ή την εταιρεία σας.","errEmail":"Παρακαλούμε εισαγάγετε το e-mail σας.","errEmailBad":"Παρακαλούμε ελέγξτε τη διεύθυνση e-mail σας.","errCountry":"Παρακαλούμε εισαγάγετε τη χώρα σας.","errConsent":"Παρακαλούμε συναινέστε στην επεξεργασία των δεδομένων σας.","mailSubject":"Αίτημα χονδρικής — {company}","mailName":"Όνομα","mailSalon":"Κατάστημα / εταιρεία","mailCountry":"Χώρα","mailEmail":"E-mail","mailPhone":"Τηλέφωνο","mailBrands":"Brands","priceRequest":"Αίτημα τιμής: {model}"};</script>
+<script>window.CONTACT_T = {"seoTitle":"Επικοινωνία — χονδρική νυφικών | QUEEN Fashion Group","seoDesc":"Επικοινωνήστε με την QUEEN Fashion Group: αιτήματα χονδρικής, managers για την πολωνική, τη γερμανική και την ιταλική αγορά, γραφείο στην Κρακοβία.","name":"Όνομα *","salon":"Κατάστημα ή εταιρεία *","email":"E-mail *","phone":"Τηλέφωνο","country":"Χώρα *","brandsLegend":"Brands που σας ενδιαφέρουν","message":"Μήνυμα","consent":"Συναινώ στην επεξεργασία των προσωπικών μου δεδομένων για την απάντηση σε αυτό το αίτημα, όπως περιγράφεται στην {link}. *","consentLink":"πολιτική απορρήτου","send":"Αποστολή αιτήματος","thanks":"Σας ευχαριστούμε","thanksText":"Το αίτημά σας εστάλη. Μια υπεύθυνη θα επικοινωνήσει μαζί σας εντός μίας εργάσιμης ημέρας. Για επείγοντα, καλέστε στο {phone} ή γράψτε στο {email}.","sending":"Αποστολή…","failText":"Δεν ήταν δυνατή η αποστολή του αιτήματος. Στείλτε το με e-mail ή WhatsApp — το κείμενο είναι ήδη συμπληρωμένο.","tooMany":"Πάρα πολλά αιτήματα από τη σύνδεσή σας. Δοκιμάστε ξανά σε λίγα λεπτά ή στείλτε το με e-mail.","sendByEmail":"Αποστολή με e-mail","sendByWhatsApp":"Αποστολή μέσω WhatsApp","browse":"Δείτε τον κατάλογο","stripAria":"Νυφικά από τα brands μας","errName":"Παρακαλούμε εισαγάγετε το όνομά σας.","errSalon":"Παρακαλούμε εισαγάγετε το κατάστημα ή την εταιρεία σας.","errEmail":"Παρακαλούμε εισαγάγετε το e-mail σας.","errEmailBad":"Παρακαλούμε ελέγξτε τη διεύθυνση e-mail σας.","errCountry":"Παρακαλούμε εισαγάγετε τη χώρα σας.","errConsent":"Παρακαλούμε συναινέστε στην επεξεργασία των δεδομένων σας.","mailSubject":"Αίτημα χονδρικής — {company}","mailName":"Όνομα","mailSalon":"Κατάστημα / εταιρεία","mailCountry":"Χώρα","mailEmail":"E-mail","mailPhone":"Τηλέφωνο","mailBrands":"Brands","priceRequest":"Αίτημα τιμής: {model}"};</script>
 <script src="/assets/js/contact.js"></script>
 </body>
 </html>

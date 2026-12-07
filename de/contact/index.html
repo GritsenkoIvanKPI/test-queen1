@@ -193,13 +193,21 @@
           <div class="picks__list"><label class="pick"><input type="checkbox" name="brands" value="Queen"><span>Queen</span></label><label class="pick"><input type="checkbox" name="brands" value="Elle"><span>Elle</span></label><label class="pick"><input type="checkbox" name="brands" value="Eleonora"><span>Eleonora</span></label><label class="pick"><input type="checkbox" name="brands" value="Atelier Lorenzo Ricci"><span>Atelier Lorenzo Ricci</span></label><label class="pick"><input type="checkbox" name="brands" value="Velina"><span>Velina</span></label><label class="pick"><input type="checkbox" name="brands" value="Nivera"><span>Nivera</span></label><label class="pick"><input type="checkbox" name="brands" value="TVOYA"><span>TVOYA</span></label></div>
         </fieldset>
         <label class="field field--wide"><span>Nachricht</span><textarea name="message" rows="4"></textarea></label>
+        <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="consent"><input type="checkbox" name="consent" required><span>Ich willige in die Verarbeitung meiner personenbezogenen Daten zur Beantwortung dieser Anfrage gemäß der <a class="u-link" href="/de/privacy/">Datenschutzerklärung</a> ein. *</span></label>
         <p class="form__error" id="formError" role="alert" hidden></p>
         <button class="btn" type="submit" data-label="Anfrage senden"><span>Anfrage senden</span></button>
+        <div class="form__fail" id="formFail" role="alert" hidden>
+          <p class="form__error" data-fail-text>Ihre Anfrage konnte nicht gesendet werden. Bitte senden Sie sie per E-Mail oder WhatsApp — der Text ist bereits ausgefüllt.</p>
+          <div class="form__fallback">
+            <a class="btn btn--sm" data-fail-mail href="mailto:managerqueen1@gmail.com" data-label="Per E-Mail senden"><span>Per E-Mail senden</span></a>
+            <a class="link" data-fail-wa href="https://wa.me/48514732941" target="_blank" rel="noopener">Per WhatsApp senden</a>
+          </div>
+        </div>
       </form>
       <div class="form-done" id="formDone" hidden tabindex="-1">
         <h2 class="h2">Vielen Dank</h2>
-        <p class="text">Ihr E-Mail-Programm wurde mit der fertigen Anfrage geöffnet. Falls nicht, schreiben Sie uns an <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a> oder rufen Sie uns an unter <a class="u-link" href="tel:+48514732941">+48 514 732 941</a>.</p>
+        <p class="text">Ihre Anfrage wurde gesendet. Eine Managerin meldet sich innerhalb eines Werktags bei Ihnen. In dringenden Fällen rufen Sie uns an unter <a class="u-link" href="tel:+48514732941">+48 514 732 941</a> oder schreiben Sie an <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a>.</p>
         <a class="link" href="/de/catalogue/">Zum Katalog</a>
       </div>
     </div>
@@ -275,7 +283,7 @@
 </footer>
 
 <script src="/assets/js/site.js"></script>
-<script>window.CONTACT_T = {"seoTitle":"Kontakt — Großhandelsanfragen für Brautkleider | QUEEN Fashion Group","seoDesc":"Kontakt zur QUEEN Fashion Group: Großhandelsanfragen, Ansprechpartner für den polnischen, deutschen und italienischen Markt, Büro in Kraków.","name":"Name *","salon":"Salon oder Firma *","email":"E-Mail *","phone":"Telefon","country":"Land *","brandsLegend":"Marken, die Sie interessieren","message":"Nachricht","consent":"Ich willige in die Verarbeitung meiner personenbezogenen Daten zur Beantwortung dieser Anfrage gemäß der {link} ein. *","consentLink":"Datenschutzerklärung","send":"Anfrage senden","thanks":"Vielen Dank","thanksText":"Ihr E-Mail-Programm wurde mit der fertigen Anfrage geöffnet. Falls nicht, schreiben Sie uns an {email} oder rufen Sie uns an unter {phone}.","browse":"Zum Katalog","stripAria":"Kleider unserer Marken","errName":"Bitte geben Sie Ihren Namen ein.","errSalon":"Bitte geben Sie Ihren Salon oder Ihre Firma ein.","errEmail":"Bitte geben Sie Ihre E-Mail-Adresse ein.","errEmailBad":"Bitte prüfen Sie Ihre E-Mail-Adresse.","errCountry":"Bitte geben Sie Ihr Land ein.","errConsent":"Bitte stimmen Sie der Datenverarbeitung zu.","mailSubject":"Großhandelsanfrage — {company}","mailName":"Name","mailSalon":"Salon / Firma","mailCountry":"Land","mailEmail":"E-Mail","mailPhone":"Telefon","mailBrands":"Marken","priceRequest":"Preisanfrage: {model}"};</script>
+<script>window.CONTACT_T = {"seoTitle":"Kontakt — Großhandelsanfragen für Brautkleider | QUEEN Fashion Group","seoDesc":"Kontakt zur QUEEN Fashion Group: Großhandelsanfragen, Ansprechpartner für den polnischen, deutschen und italienischen Markt, Büro in Kraków.","name":"Name *","salon":"Salon oder Firma *","email":"E-Mail *","phone":"Telefon","country":"Land *","brandsLegend":"Marken, die Sie interessieren","message":"Nachricht","consent":"Ich willige in die Verarbeitung meiner personenbezogenen Daten zur Beantwortung dieser Anfrage gemäß der {link} ein. *","consentLink":"Datenschutzerklärung","send":"Anfrage senden","thanks":"Vielen Dank","thanksText":"Ihre Anfrage wurde gesendet. Eine Managerin meldet sich innerhalb eines Werktags bei Ihnen. In dringenden Fällen rufen Sie uns an unter {phone} oder schreiben Sie an {email}.","sending":"Wird gesendet…","failText":"Ihre Anfrage konnte nicht gesendet werden. Bitte senden Sie sie per E-Mail oder WhatsApp — der Text ist bereits ausgefüllt.","tooMany":"Zu viele Anfragen von Ihrer Verbindung. Bitte versuchen Sie es in einigen Minuten erneut oder senden Sie sie per E-Mail.","sendByEmail":"Per E-Mail senden","sendByWhatsApp":"Per WhatsApp senden","browse":"Zum Katalog","stripAria":"Kleider unserer Marken","errName":"Bitte geben Sie Ihren Namen ein.","errSalon":"Bitte geben Sie Ihren Salon oder Ihre Firma ein.","errEmail":"Bitte geben Sie Ihre E-Mail-Adresse ein.","errEmailBad":"Bitte prüfen Sie Ihre E-Mail-Adresse.","errCountry":"Bitte geben Sie Ihr Land ein.","errConsent":"Bitte stimmen Sie der Datenverarbeitung zu.","mailSubject":"Großhandelsanfrage — {company}","mailName":"Name","mailSalon":"Salon / Firma","mailCountry":"Land","mailEmail":"E-Mail","mailPhone":"Telefon","mailBrands":"Marken","priceRequest":"Preisanfrage: {model}"};</script>
 <script src="/assets/js/contact.js"></script>
 </body>
 </html>

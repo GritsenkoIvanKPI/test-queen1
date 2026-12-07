@@ -193,13 +193,21 @@
           <div class="picks__list"><label class="pick"><input type="checkbox" name="brands" value="Queen"><span>Queen</span></label><label class="pick"><input type="checkbox" name="brands" value="Elle"><span>Elle</span></label><label class="pick"><input type="checkbox" name="brands" value="Eleonora"><span>Eleonora</span></label><label class="pick"><input type="checkbox" name="brands" value="Atelier Lorenzo Ricci"><span>Atelier Lorenzo Ricci</span></label><label class="pick"><input type="checkbox" name="brands" value="Velina"><span>Velina</span></label><label class="pick"><input type="checkbox" name="brands" value="Nivera"><span>Nivera</span></label><label class="pick"><input type="checkbox" name="brands" value="TVOYA"><span>TVOYA</span></label></div>
         </fieldset>
         <label class="field field--wide"><span>Messaggio</span><textarea name="message" rows="4"></textarea></label>
+        <label class="hp" aria-hidden="true">Website <input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="consent"><input type="checkbox" name="consent" required><span>Acconsento al trattamento dei miei dati personali per rispondere a questa richiesta, come descritto nella <a class="u-link" href="/it/privacy/">privacy policy</a>. *</span></label>
         <p class="form__error" id="formError" role="alert" hidden></p>
         <button class="btn" type="submit" data-label="Invia richiesta"><span>Invia richiesta</span></button>
+        <div class="form__fail" id="formFail" role="alert" hidden>
+          <p class="form__error" data-fail-text>Non è stato possibile inviare la richiesta. La invii via e-mail o WhatsApp: il testo è già compilato.</p>
+          <div class="form__fallback">
+            <a class="btn btn--sm" data-fail-mail href="mailto:managerqueen1@gmail.com" data-label="Invia via e-mail"><span>Invia via e-mail</span></a>
+            <a class="link" data-fail-wa href="https://wa.me/48514732941" target="_blank" rel="noopener">Invia su WhatsApp</a>
+          </div>
+        </div>
       </form>
       <div class="form-done" id="formDone" hidden tabindex="-1">
         <h2 class="h2">Grazie</h2>
-        <p class="text">Il Suo programma di posta si è aperto con la richiesta pronta all'invio. In caso contrario, ci scriva a <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a> o chiami il <a class="u-link" href="tel:+48514732941">+48 514 732 941</a>.</p>
+        <p class="text">La Sua richiesta è stata inviata. Una manager La contatterà entro un giorno lavorativo. Per urgenze chiami il <a class="u-link" href="tel:+48514732941">+48 514 732 941</a> o scriva a <a class="u-link" href="mailto:managerqueen1@gmail.com">managerqueen1@gmail.com</a>.</p>
         <a class="link" href="/it/catalogue/">Sfoglia il catalogo</a>
       </div>
     </div>
@@ -275,7 +283,7 @@
 </footer>
 
 <script src="/assets/js/site.js"></script>
-<script>window.CONTACT_T = {"seoTitle":"Contatti — richieste all'ingrosso di abiti da sposa | QUEEN Fashion Group","seoDesc":"Contatti QUEEN Fashion Group: richieste all'ingrosso, manager per i mercati polacco, tedesco e italiano, sede a Cracovia.","name":"Nome *","salon":"Atelier o azienda *","email":"E-mail *","phone":"Telefono","country":"Paese *","brandsLegend":"Brand di Suo interesse","message":"Messaggio","consent":"Acconsento al trattamento dei miei dati personali per rispondere a questa richiesta, come descritto nella {link}. *","consentLink":"privacy policy","send":"Invia richiesta","thanks":"Grazie","thanksText":"Il Suo programma di posta si è aperto con la richiesta pronta all'invio. In caso contrario, ci scriva a {email} o chiami il {phone}.","browse":"Sfoglia il catalogo","stripAria":"Abiti dei nostri brand","errName":"Inserisca il Suo nome.","errSalon":"Inserisca il nome dell'atelier o dell'azienda.","errEmail":"Inserisca la Sua e-mail.","errEmailBad":"Verifichi l'indirizzo e-mail.","errCountry":"Inserisca il Paese.","errConsent":"È necessario il consenso al trattamento dei dati.","mailSubject":"Richiesta ingrosso — {company}","mailName":"Nome","mailSalon":"Atelier / azienda","mailCountry":"Paese","mailEmail":"E-mail","mailPhone":"Telefono","mailBrands":"Brand","priceRequest":"Richiesta prezzo: {model}"};</script>
+<script>window.CONTACT_T = {"seoTitle":"Contatti — richieste all'ingrosso di abiti da sposa | QUEEN Fashion Group","seoDesc":"Contatti QUEEN Fashion Group: richieste all'ingrosso, manager per i mercati polacco, tedesco e italiano, sede a Cracovia.","name":"Nome *","salon":"Atelier o azienda *","email":"E-mail *","phone":"Telefono","country":"Paese *","brandsLegend":"Brand di Suo interesse","message":"Messaggio","consent":"Acconsento al trattamento dei miei dati personali per rispondere a questa richiesta, come descritto nella {link}. *","consentLink":"privacy policy","send":"Invia richiesta","thanks":"Grazie","thanksText":"La Sua richiesta è stata inviata. Una manager La contatterà entro un giorno lavorativo. Per urgenze chiami il {phone} o scriva a {email}.","sending":"Invio in corso…","failText":"Non è stato possibile inviare la richiesta. La invii via e-mail o WhatsApp: il testo è già compilato.","tooMany":"Troppe richieste dalla Sua connessione. Riprovi tra qualche minuto o la invii via e-mail.","sendByEmail":"Invia via e-mail","sendByWhatsApp":"Invia su WhatsApp","browse":"Sfoglia il catalogo","stripAria":"Abiti dei nostri brand","errName":"Inserisca il Suo nome.","errSalon":"Inserisca il nome dell'atelier o dell'azienda.","errEmail":"Inserisca la Sua e-mail.","errEmailBad":"Verifichi l'indirizzo e-mail.","errCountry":"Inserisca il Paese.","errConsent":"È necessario il consenso al trattamento dei dati.","mailSubject":"Richiesta ingrosso — {company}","mailName":"Nome","mailSalon":"Atelier / azienda","mailCountry":"Paese","mailEmail":"E-mail","mailPhone":"Telefono","mailBrands":"Brand","priceRequest":"Richiesta prezzo: {model}"};</script>
 <script src="/assets/js/contact.js"></script>
 </body>
 </html>
