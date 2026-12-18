@@ -325,7 +325,7 @@
    "nav": {
     "megaText": "Siedem marek sukien ślubnych od jednego producenta — każda o własnym charakterze, wszystkie w tym samym standardzie.",
     "featureTitle": "Nowa kolekcja — Queen 2027",
-    "footerTagline": "Ręcznie szyte suknie ślubne od producenta dla salonów na całym świecie."
+    "footerTagline": "Ręcznie szyte suknie ślubne od producenta, dostarczane do salonów w 18 krajach."
    },
    "home": {
     "seoTitle": "QUEEN Fashion Group — suknie ślubne hurtowo od producenta",
@@ -342,7 +342,7 @@
      "title": "Atelier z historią",
      "texts": [
       "QUEEN Fashion Group łączy pod jednym dachem siedem marek sukien ślubnych — od flagowej linii QUEEN po młodsze marki o własnym charakterze.",
-      "Każda suknia powstaje ręcznie w naszej własnej produkcji, gdzie kontrolujemy każdy etap — od wyboru tkaniny po ostatnie zdobienie. Zaopatrujemy salony, butiki i showroomy w całej Europie, a nasze kolekcje prezentujemy na Barcelona Bridal Fashion Week, Bridal Fashion Warsaw i Fiera Milano."
+      "Każda suknia powstaje ręcznie w naszej własnej produkcji, gdzie kontrolujemy każdy etap — od wyboru tkaniny po ostatnie zdobienie. Zaopatrujemy salony, butiki i showroomy w 18 krajach, a nasze kolekcje prezentujemy na Barcelona Bridal Fashion Week, Bridal Fashion Warsaw i Fiera Milano."
      ],
      "stats": [
       {
@@ -388,7 +388,7 @@
       },
       {
        "title": "Zamówienia każdej wielkości",
-       "text": "Duże zamówienia hurtowe i mniejsze partie, z szybką dostawą na cały świat."
+       "text": "Duże zamówienia hurtowe i mniejsze partie, z szybką dostawą do partnerów w 18 krajach."
       },
       {
        "title": "Wsparcie marketingowe",
@@ -549,7 +549,7 @@
       },
       {
        "title": "Terminowość",
-       "text": "Szybka produkcja zamówień o każdej wielkości i sprawna dostawa w dowolne miejsce na świecie."
+       "text": "Szybka produkcja zamówień o każdej wielkości i sprawna dostawa do partnerów w 18 krajach."
       }
      ]
     },
@@ -778,7 +778,7 @@
     "title": "Nasz debiut na Barcelona Bridal Fashion Week",
     "date": "2025",
     "tag": "Tydzień mody",
-    "lead": "Queen Wedding Dresses zadebiutowała na prestiżowym Barcelona Bridal Fashion Week 2025, zyskała nowych klientów w Hiszpanii i poszerzyła swoją sieć do 18 krajów na świecie.",
+    "lead": "QUEEN Fashion Group zadebiutowała na prestiżowym Barcelona Bridal Fashion Week 2025, zyskała nowych klientów w Hiszpanii i poszerzyła swoją sieć do 18 krajów.",
     "body": [
      "Barcelona Bridal Fashion Week to jedno z najważniejszych wydarzeń w kalendarzu mody ślubnej. Przyjeżdżają tu kupcy z salonów z całej Europy i spoza niej, aby jako pierwsi zobaczyć nowy sezon i poznać stojących za nim producentów.",
      "Dla QUEEN był to debiut na tej scenie. Nasz zespół zaprezentował na stoisku najnowsze kolekcje, a kupcy mogli z bliska obejrzeć suknie — konstrukcję gorsetów, koronkę i wykończenie, które wyróżniają naszą ręczną produkcję.",
@@ -789,7 +789,7 @@
     "title": "Bridal Fashion Warsaw 2025",
     "date": "17–18 maja 2025",
     "tag": "Targi",
-    "lead": "W dniach 17–18 maja Queen Wedding Dresses wzięła udział w Bridal Fashion Warsaw 2025. Przez oba dni nasze stoisko było pełne polskich klientów.",
+    "lead": "W dniach 17–18 maja QUEEN Fashion Group wzięła udział w Bridal Fashion Warsaw 2025. Przez oba dni nasze stoisko było pełne polskich klientów.",
     "body": [
      "Polska to jeden z naszych kluczowych rynków, a Bridal Fashion Warsaw to miejsce, w którym osobiście spotykamy wielu partnerów. Przez dwa dni na stoisku panował ruch od otwarcia do zamknięcia.",
      "Największe zainteresowanie wzbudziła kolekcja 2026. Właściciele salonów przychodzili zobaczyć nowe sylwetki, omówić asortyment na nadchodzący sezon i uzgodnić pierwsze zamówienia.",
@@ -868,7 +868,7 @@
     "keyModels": "Schlüsselmodelle",
     "silhouettes": "Silhouetten",
     "fabrics": "Stoffe",
-    "production": "Fertigung",
+    "production": "Fertigungszeit",
     "productionValue": "Handgefertigt in eigener Produktion",
     "minOrder": "Mindestbestellung",
     "minOrderValue": "5 Kleider aus einer neuen Kollektion",
@@ -946,7 +946,7 @@
     "madeToOrderValue": "Ärmel, Länge, Schleppe und Farbe lassen sich für Ihre Kundin anpassen",
     "minOrder": "Mindestbestellung",
     "minOrderValue": "5 Kleider aus einer neuen Kollektion — Modelle und Marken frei kombinierbar",
-    "production": "Fertigung",
+    "production": "Fertigungszeit",
     "productionValue": "6–8 Wochen nach Anzahlung, von Mai bis September 8–12 Wochen",
     "payment": "Zahlung",
     "paymentValue": "30 % Anzahlung, 70 % vor Versand. EUR, PLN oder USD",
@@ -1110,7 +1110,7 @@
      "note": "aus einer neuen Kollektion"
     },
     {
-     "label": "Fertigung",
+     "label": "Fertigungszeit",
      "value": "6–8 Wochen",
      "note": "8–12 Wochen in der Saison, Mai – September"
     },
@@ -1127,7 +1127,7 @@
    "nav": {
     "megaText": "Sieben Brautmodenmarken aus einer Hand — jede mit eigenem Charakter, alle nach demselben Standard gefertigt.",
     "featureTitle": "Neue Kollektion — Queen 2027",
-    "footerTagline": "Handgefertigte Brautkleider direkt vom Hersteller, für Brautmodengeschäfte weltweit."
+    "footerTagline": "Handgefertigte Brautkleider direkt vom Hersteller, geliefert an Brautmodengeschäfte in 18 Ländern."
    },
    "home": {
     "seoTitle": "QUEEN Fashion Group — Brautkleider im Großhandel vom Hersteller",
@@ -1144,7 +1144,7 @@
      "title": "Ein Atelier mit Geschichte",
      "texts": [
       "Die QUEEN Fashion Group vereint sieben Brautmodenmarken unter einem Dach — von der Signature-Linie QUEEN bis zu jüngeren Labels mit eigener Handschrift.",
-      "Jedes Kleid entsteht in Handarbeit in unserer eigenen Produktion, in der jeder Schritt kontrolliert wird — von der Stoffauswahl bis zur letzten Verzierung. Wir beliefern Salons, Boutiquen und Showrooms in ganz Europa und präsentieren unsere Kollektionen auf der Barcelona Bridal Fashion Week, der Bridal Fashion Warsaw und der Fiera Milano."
+      "Jedes Kleid entsteht in Handarbeit in unserer eigenen Produktion, in der jeder Schritt kontrolliert wird — von der Stoffauswahl bis zur letzten Verzierung. Wir beliefern Salons, Boutiquen und Showrooms in 18 Ländern und präsentieren unsere Kollektionen auf der Barcelona Bridal Fashion Week, der Bridal Fashion Warsaw und der Fiera Milano."
      ],
      "stats": [
       {
@@ -1154,10 +1154,10 @@
        "label": "Länder"
       },
       {
-       "label": "Kleider Mindestbestellung"
+       "label": "Kleider in der Mindestbestellung"
       },
       {
-       "label": "Wochen Fertigung"
+       "label": "Produktionswochen"
       }
      ]
     },
@@ -1190,7 +1190,7 @@
       },
       {
        "title": "Jede Bestellgröße",
-       "text": "Große Großhandels- und kleine Bestellungen, mit schneller Lieferung weltweit."
+       "text": "Großaufträge und kleine Bestellungen, mit schneller Lieferung an Partner in 18 Ländern."
       },
       {
        "title": "Marketing-Support",
@@ -1304,7 +1304,7 @@
      "title": "Sieben Brautmarken unter einem Dach, gefertigt in eigener Produktion",
      "texts": [
       "Die QUEEN Fashion Group ist aus QUEEN hervorgegangen — einer Brautmodenmarke, bekannt für strukturierte Korsagen, feine Spitze und lange Schleppen. Heute vereint die Gruppe sieben Marken, von der Signature-Linie QUEEN bis zu jüngeren Labels mit eigener Handschrift.",
-      "Wir arbeiten mit Inhaberinnen und Inhabern von Brautmodengeschäften, Boutiquen und Showrooms. Partner bestellen aus unseren Katalogen oder wünschen exklusive Einzelanfertigungen — wir nehmen große Großhandels- wie auch kleine Bestellungen an.",
+      "Wir arbeiten mit Inhaberinnen und Inhabern von Brautmodengeschäften, Boutiquen und Showrooms. Partner bestellen aus unseren Katalogen oder wünschen exklusive Einzelanfertigungen — wir nehmen Großaufträge ebenso wie kleine Bestellungen an.",
       "Unsere Ansprechpartner helfen jedem Salon, sich im Sortiment zurechtzufinden: welche Modelle und Farben in dieser Saison gefragt sind und welche Zahlungs- und Lieferart am besten passt."
      ]
     },
@@ -1351,7 +1351,7 @@
       },
       {
        "title": "Termintreue",
-       "text": "Schnelle Fertigung für Bestellungen jeder Größe und zügige Lieferung weltweit."
+       "text": "Schnelle Fertigung für Bestellungen jeder Größe und zügige Lieferung an Partner in 18 Ländern."
       }
      ]
     },
@@ -1377,7 +1377,7 @@
       "text": "Ab 5 Kleidern aus einer neuen Kollektion, mit 30 % Anzahlung."
      },
      {
-      "title": "Fertigung",
+      "title": "Fertigungszeit",
       "text": "6–8 Wochen nach Anzahlung, von Mai bis September 8–12 Wochen."
      },
      {
@@ -1580,7 +1580,7 @@
     "title": "Unser Debüt auf der Barcelona Bridal Fashion Week",
     "date": "2025",
     "tag": "Fashion Week",
-    "lead": "Queen Wedding Dresses feierte sein Debüt auf der renommierten Barcelona Bridal Fashion Week 2025, gewann neue Kunden in Spanien und erweiterte sein Netzwerk auf 18 Länder weltweit.",
+    "lead": "Die QUEEN Fashion Group feierte ihr Debüt auf der renommierten Barcelona Bridal Fashion Week 2025, gewann neue Kunden in Spanien und erweiterte ihr Netzwerk auf 18 Länder.",
     "body": [
      "Die Barcelona Bridal Fashion Week ist einer der wichtigsten Termine im Brautmodenkalender. Einkäufer von Salons aus ganz Europa und darüber hinaus kommen hierher, um die neue Saison als Erste zu sehen und die Hersteller dahinter kennenzulernen.",
      "Für QUEEN war es der erste Auftritt auf dieser Bühne. Unser Team präsentierte am Stand die neuesten Kollektionen, und die Einkäufer konnten die Kleider aus der Nähe betrachten — die Korsagenkonstruktion, die Spitze und die Verarbeitung, die unsere Handfertigung auszeichnen.",
@@ -1591,7 +1591,7 @@
     "title": "Bridal Fashion Warsaw 2025",
     "date": "17.–18. Mai 2025",
     "tag": "Fachmesse",
-    "lead": "Am 17. und 18. Mai nahm Queen Wedding Dresses an der Bridal Fashion Warsaw 2025 teil. An beiden Tagen war unser Stand voller Kunden aus Polen.",
+    "lead": "Am 17. und 18. Mai nahm die QUEEN Fashion Group an der Bridal Fashion Warsaw 2025 teil. An beiden Tagen war unser Stand voller Kunden aus Polen.",
     "body": [
      "Polen ist einer unserer wichtigsten Märkte, und auf der Bridal Fashion Warsaw treffen wir viele unserer Partner persönlich. An beiden Tagen war der Stand von der Öffnung bis zum Schluss gut besucht.",
      "Die Kollektion 2026 zog die meiste Aufmerksamkeit auf sich. Salon-Inhaber kamen, um die neuen Silhouetten zu sehen, das Sortiment für die kommende Saison zu besprechen und erste Bestellungen zu vereinbaren.",
@@ -1937,7 +1937,7 @@
    "nav": {
     "megaText": "Семь брендов свадебных платьев от одного производителя — у каждого свой характер, все созданы по единому стандарту.",
     "featureTitle": "Новая коллекция — Queen 2027",
-    "footerTagline": "Свадебные платья ручной работы от производителя для салонов по всему миру."
+    "footerTagline": "Свадебные платья ручной работы от производителя — поставки в салоны 18 стран."
    },
    "home": {
     "seoTitle": "QUEEN Fashion Group — свадебные платья оптом от производителя",
@@ -1954,7 +1954,7 @@
      "title": "Ателье с историей",
      "texts": [
       "QUEEN Fashion Group объединяет семь брендов свадебных платьев — от фирменной линии QUEEN до молодых марок со своим почерком.",
-      "Каждое платье создаётся вручную на собственном производстве, где под контролем каждый этап — от выбора ткани до финального декора. Мы поставляем платья салонам, бутикам и шоурумам по всей Европе и представляем коллекции на Barcelona Bridal Fashion Week, Bridal Fashion Warsaw и Fiera Milano."
+      "Каждое платье создаётся вручную на собственном производстве, где под контролем каждый этап — от выбора ткани до финального декора. Мы поставляем платья салонам, бутикам и шоурумам в 18 странах и представляем коллекции на Barcelona Bridal Fashion Week, Bridal Fashion Warsaw и Fiera Milano."
      ],
      "stats": [
       {
@@ -2000,7 +2000,7 @@
       },
       {
        "title": "Заказы любого объёма",
-       "text": "Крупный опт и небольшие заказы, быстрая доставка по всему миру."
+       "text": "Крупный опт и небольшие заказы, быстрая доставка партнёрам в 18 странах."
       },
       {
        "title": "Маркетинговая поддержка",
@@ -2161,7 +2161,7 @@
       },
       {
        "title": "Точно в срок",
-       "text": "Быстрое производство заказов любого объёма и оперативная доставка по всему миру."
+       "text": "Быстрое производство заказов любого объёма и оперативная доставка партнёрам в 18 странах."
       }
      ]
     },
@@ -2390,7 +2390,7 @@
     "title": "Наш дебют на Barcelona Bridal Fashion Week",
     "date": "2025",
     "tag": "Неделя моды",
-    "lead": "Queen Wedding Dresses дебютировала на престижной Barcelona Bridal Fashion Week 2025, привлекла новых клиентов в Испании и расширила свою сеть до 18 стран мира.",
+    "lead": "QUEEN Fashion Group дебютировала на престижной Barcelona Bridal Fashion Week 2025, привлекла новых клиентов в Испании и расширила свою сеть до 18 стран.",
     "body": [
      "Barcelona Bridal Fashion Week — одно из важнейших событий свадебного календаря. Сюда приезжают байеры салонов со всей Европы и не только, чтобы первыми увидеть новый сезон и познакомиться с производителями.",
      "Для QUEEN это был первый выход на эту сцену. Наша команда представила на стенде новейшие коллекции, и байеры могли рассмотреть платья вблизи — корсетную конструкцию, кружево и отделку, которые отличают наше производство ручной работы.",
@@ -2401,7 +2401,7 @@
     "title": "Bridal Fashion Warsaw 2025",
     "date": "17–18 мая 2025",
     "tag": "Выставка",
-    "lead": "17–18 мая Queen Wedding Dresses приняла участие в Bridal Fashion Warsaw 2025. Оба дня наш стенд был полон польских клиентов.",
+    "lead": "17–18 мая QUEEN Fashion Group приняла участие в Bridal Fashion Warsaw 2025. Оба дня наш стенд был полон польских клиентов.",
     "body": [
      "Польша — один из наших ключевых рынков, и на Bridal Fashion Warsaw мы лично встречаемся со многими партнёрами. Два дня на стенде было многолюдно от открытия до закрытия.",
      "Больше всего внимания привлекла коллекция 2026 года. Владельцы салонов приходили увидеть новые силуэты, обсудить ассортимент на предстоящий сезон и согласовать первые заказы.",
@@ -2743,14 +2743,14 @@
    "nav": {
     "megaText": "Sette brand di abiti da sposa da un unico produttore — ognuno con il proprio carattere, tutti realizzati con lo stesso standard.",
     "featureTitle": "Nuova collezione — Queen 2027",
-    "footerTagline": "Abiti da sposa fatti a mano, direttamente dal produttore, per atelier sposa in tutto il mondo."
+    "footerTagline": "Abiti da sposa fatti a mano, direttamente dal produttore, forniti ad atelier sposa in 18 Paesi."
    },
    "home": {
     "seoTitle": "QUEEN Fashion Group — Abiti da sposa all'ingrosso dal produttore",
     "seoDescription": "Abiti da sposa all'ingrosso direttamente dal produttore: sette brand, realizzati a mano nella nostra produzione, per atelier sposa in 18 Paesi.",
     "hero": {
      "label": "QUEEN Fashion Group",
-     "title": "Sette brand sposa, una sola maison",
+     "title": "Sette marchi di abiti da sposa, una sola maison",
      "text": "Abiti da sposa fatti a mano, direttamente dal produttore, forniti all'ingrosso ad atelier sposa in 18 Paesi.",
      "button": "Diventa partner",
      "link": "Scopri i nostri brand"
@@ -2760,17 +2760,17 @@
      "title": "Un atelier con una storia",
      "texts": [
       "QUEEN Fashion Group riunisce sette brand di abiti da sposa sotto lo stesso tetto — dalla linea firma QUEEN a marchi più giovani, ciascuno con una propria cifra stilistica.",
-      "Ogni abito è realizzato a mano nella nostra produzione, dove ogni fase è controllata, dalla scelta del tessuto alla decorazione finale. Riforniamo atelier, boutique e showroom in tutta Europa e presentiamo le nostre collezioni a Barcelona Bridal Fashion Week, Bridal Fashion Warsaw e Fiera Milano."
+      "Ogni abito è realizzato a mano nella nostra produzione, dove ogni fase è controllata, dalla scelta del tessuto alla decorazione finale. Riforniamo atelier, boutique e showroom in 18 Paesi e presentiamo le nostre collezioni a Barcelona Bridal Fashion Week, Bridal Fashion Warsaw e Fiera Milano."
      ],
      "stats": [
       {
-       "label": "brand sposa"
+       "label": "marchi di abiti da sposa"
       },
       {
        "label": "Paesi"
       },
       {
-       "label": "abiti ordine minimo"
+       "label": "ordine minimo di abiti"
       },
       {
        "label": "settimane di produzione"
@@ -2806,7 +2806,7 @@
       },
       {
        "title": "Ordini di ogni volume",
-       "text": "Grandi forniture e piccoli ordini, con consegna rapida in tutto il mondo."
+       "text": "Grandi forniture e piccoli ordini, con consegna rapida ai partner in 18 Paesi."
       },
       {
        "title": "Supporto marketing",
@@ -2917,7 +2917,7 @@
      "text": "Abiti da sposa fatti a mano, direttamente dal produttore, per atelier sposa in 18 Paesi."
     },
     "story": {
-     "title": "Sette brand sposa sotto lo stesso tetto, realizzati nella nostra produzione",
+     "title": "Sette marchi di abiti da sposa sotto lo stesso tetto, realizzati nella nostra produzione",
      "texts": [
       "QUEEN Fashion Group nasce da QUEEN — un brand di abiti da sposa noto per i corpetti strutturati a corsetto, i pizzi pregiati e gli strascichi lunghi. Oggi il gruppo riunisce sette brand, dalla linea firma QUEEN a marchi più giovani, ciascuno con una propria cifra stilistica.",
       "Lavoriamo con titolari di atelier sposa, boutique e showroom. I partner ordinano dai nostri cataloghi o richiedono una sartoria esclusiva su misura; accettiamo sia grandi forniture sia piccoli ordini.",
@@ -2967,7 +2967,7 @@
       },
       {
        "title": "Puntualità",
-       "text": "Produzione rapida per ordini di qualsiasi volume e consegna veloce in tutto il mondo."
+       "text": "Produzione rapida per ordini di qualsiasi volume e consegna veloce ai partner in 18 Paesi."
       }
      ]
     },
@@ -3196,7 +3196,7 @@
     "title": "Il nostro debutto a Barcelona Bridal Fashion Week",
     "date": "2025",
     "tag": "Fashion week",
-    "lead": "Queen Wedding Dresses ha debuttato alla prestigiosa Barcelona Bridal Fashion Week 2025, acquisendo nuovi clienti in Spagna e ampliando la propria rete a 18 Paesi nel mondo.",
+    "lead": "QUEEN Fashion Group ha debuttato alla prestigiosa Barcelona Bridal Fashion Week 2025, acquisendo nuovi clienti in Spagna e ampliando la propria rete a 18 Paesi.",
     "body": [
      "Barcelona Bridal Fashion Week è uno degli appuntamenti più importanti del calendario sposa. Buyer di atelier da tutta Europa e non solo vi partecipano per vedere in anteprima la nuova stagione e incontrare i produttori.",
      "Per QUEEN è stata la prima volta su questo palcoscenico. Il nostro team ha presentato le ultime collezioni allo stand, dove i buyer hanno potuto osservare da vicino gli abiti — la costruzione del corsetto, il pizzo e le finiture che contraddistinguono la nostra produzione artigianale.",
@@ -3207,7 +3207,7 @@
     "title": "Bridal Fashion Warsaw 2025",
     "date": "17–18 maggio 2025",
     "tag": "Fiera",
-    "lead": "Il 17 e 18 maggio Queen Wedding Dresses ha partecipato a Bridal Fashion Warsaw 2025. Il nostro stand è stato affollato di clienti polacchi in entrambe le giornate.",
+    "lead": "Il 17 e 18 maggio QUEEN Fashion Group ha partecipato a Bridal Fashion Warsaw 2025. Il nostro stand è stato affollato di clienti polacchi in entrambe le giornate.",
     "body": [
      "La Polonia è uno dei nostri mercati principali, e Bridal Fashion Warsaw è l'occasione per incontrare di persona molti dei nostri partner. Per due giorni lo stand è stato animato dall'apertura alla chiusura.",
      "La collezione 2026 ha attirato la maggiore attenzione. I titolari di atelier sono venuti a vedere le nuove silhouette, discutere l'assortimento per la prossima stagione e concordare i primi ordini.",
@@ -3220,7 +3220,7 @@
     "tag": "Fiera",
     "lead": "Il team QUEEN ha presentato le collezioni nel proprio stand a Fiera Milano, incontrando buyer dall'Italia e da tutta Europa.",
     "body": [
-     "Milano è il luogo naturale in cui un brand sposa incontra il mercato: la città detta il tono della moda e le sue fiere riuniscono buyer in cerca di qualità e design.",
+     "Milano è il luogo naturale in cui un marchio di abiti da sposa incontra il mercato: la città detta il tono della moda e le sue fiere riuniscono buyer in cerca di qualità e design.",
      "Allo stand abbiamo presentato abiti delle collezioni attuali e parlato con gli atelier delle loro clienti, degli stili più richiesti e delle condizioni di collaborazione.",
      "Per i nostri partner italiani è disponibile un manager dedicato che offre consulenza in italiano su assortimento, pagamento e consegna. Se non ci ha incontrato a Milano, ci contatti: Le invieremo lookbook e listino."
     ]
@@ -3230,14 +3230,14 @@
  "el": {
   "ui": {
    "nav": {
-    "brands": "Brands",
+    "brands": "Μάρκες",
     "catalogue": "Κατάλογος",
     "aboutUs": "Σχετικά με εμάς",
     "blog": "Blog",
     "contacts": "Επικοινωνία",
     "home": "Αρχική",
-    "ourBrands": "Τα brands μας",
-    "allBrands": "Όλα τα brands",
+    "ourBrands": "Οι μάρκες μας",
+    "allBrands": "Όλες οι μάρκες",
     "fullCatalogue": "Πλήρης κατάλογος",
     "company": "Εταιρεία",
     "partners": "Συνεργάτες",
@@ -3308,8 +3308,8 @@
    },
    "catalogue": {
     "title": "Όλα τα μοντέλα",
-    "intro": "Όλα τα μοντέλα όλων των brands σε ένα σημείο. Επιλέξτε brand και φιλτράρετε κατά γραμμή, μανίκια ή ύφασμα.",
-    "brandIntro": "Ο κατάλογος {brand}. Αλλάξτε brand επάνω όποτε θέλετε ή φιλτράρετε κατά γραμμή, μανίκια ή ύφασμα.",
+    "intro": "Όλα τα μοντέλα όλων των μαρκών σε ένα σημείο. Επιλέξτε μάρκα και φιλτράρετε κατά γραμμή, μανίκια ή ύφασμα.",
+    "brandIntro": "Ο κατάλογος {brand}. Αλλάξτε μάρκα επάνω όποτε θέλετε ή φιλτράρετε κατά γραμμή, μανίκια ή ύφασμα.",
     "all": "Όλα",
     "filters": "Φίλτρα",
     "sort": "Ταξινόμηση",
@@ -3329,7 +3329,7 @@
      "one": "Εμφάνιση {n} μοντέλου",
      "other": "Εμφάνιση {n} μοντέλων"
     },
-    "brandAria": "Brand",
+    "brandAria": "Μάρκα",
     "modelsAria": "Μοντέλα",
     "gCollection": "Συλλογή",
     "gSilhouette": "Γραμμή",
@@ -3340,11 +3340,11 @@
     "withVideo": "Με βίντεο",
     "soonTitle": "{brand} — σύντομα",
     "soonText": "Η συλλογή φωτογραφίζεται. Βασικά μοντέλα: {keys}.",
-    "askManager": "Ρωτήστε έναν manager",
+    "askManager": "Ρωτήστε έναν σύμβουλο",
     "noMatch": "Κανένα μοντέλο δεν ταιριάζει με αυτά τα φίλτρα",
     "docTitle": "Κατάλογος νυφικών χονδρικής | QUEEN Fashion Group",
     "docTitleBrand": "Κατάλογος {brand} | QUEEN Fashion Group",
-    "seoDesc": "Κατάλογος χονδρικής με {n} μοντέλα νυφικών. Φιλτράρετε κατά brand, συλλογή, γραμμή, μανίκια και ύφασμα."
+    "seoDesc": "Κατάλογος χονδρικής με {n} μοντέλα νυφικών. Φιλτράρετε κατά μάρκα, συλλογή, γραμμή, μανίκια και ύφασμα."
    },
    "model": {
     "front": "{name} — μπροστά",
@@ -3363,7 +3363,7 @@
     "madeToOrder": "Κατά παραγγελία",
     "madeToOrderValue": "Μανίκια, μήκος, ουρά και χρώμα προσαρμόζονται για την πελάτισσά σας",
     "minOrder": "Ελάχιστη παραγγελία",
-    "minOrderValue": "5 νυφικά από νέα συλλογή — μοντέλα και brands συνδυάζονται",
+    "minOrderValue": "5 νυφικά από νέα συλλογή — μοντέλα και μάρκες συνδυάζονται",
     "production": "Παραγωγή",
     "productionValue": "6–8 εβδομάδες μετά την προκαταβολή, 8–12 εβδομάδες από Μάιο έως Σεπτέμβριο",
     "payment": "Πληρωμή",
@@ -3371,7 +3371,7 @@
     "delivery": "Παράδοση",
     "deliveryValue": "DPD, από πόρτα σε πόρτα στο κατάστημά σας",
     "requestPrice": "Ζητήστε τιμή",
-    "askManager": "Ρωτήστε έναν manager",
+    "askManager": "Ρωτήστε έναν σύμβουλο",
     "sizesTerms": "Μεγέθη & όροι χονδρικής",
     "switchModel": "Αλλαγή μοντέλου",
     "previous": "Προηγούμενο",
@@ -3394,14 +3394,14 @@
     "keyModelsLine": "Βασικά μοντέλα · {keys}",
     "discover": "Ανακαλύψτε το {brand}",
     "catalogue": "Κατάλογος",
-    "seoTitle": "Τα brands μας — {n} brands νυφικών | QUEEN Fashion Group",
-    "seoDesc": "Επτά brands νυφικών από έναν κατασκευαστή, χονδρική για νυφικά καταστήματα: {list}."
+    "seoTitle": "Οι μάρκες μας — {n} μάρκες νυφικών | QUEEN Fashion Group",
+    "seoDesc": "Επτά μάρκες νυφικών από έναν κατασκευαστή, χονδρική για νυφικά καταστήματα: {list}."
    },
    "about": {
     "heroAlt": "Νύφη με νυφικό Eleonora σε κήπο ανακτόρου",
-    "allBrands": "Όλα τα brands",
+    "allBrands": "Όλες οι μάρκες",
     "seoTitle": "Σχετικά με εμάς — κατασκευαστής νυφικών | QUEEN Fashion Group",
-    "seoDesc": "QUEEN Fashion Group: επτά brands νυφικών, χειροποίητα στη δική μας παραγωγή, με χονδρική διάθεση σε νυφικά καταστήματα σε 18 χώρες."
+    "seoDesc": "QUEEN Fashion Group: επτά μάρκες χειροποίητων νυφικών από τη δική μας παραγωγή, με χονδρική διάθεση σε νυφικά καταστήματα σε 18 χώρες."
    },
    "partners": {
     "becomePartner": "Γίνετε συνεργάτης",
@@ -3411,13 +3411,13 @@
    },
    "contact": {
     "seoTitle": "Επικοινωνία — χονδρική νυφικών | QUEEN Fashion Group",
-    "seoDesc": "Επικοινωνήστε με την QUEEN Fashion Group: αιτήματα χονδρικής, managers για την πολωνική, τη γερμανική και την ιταλική αγορά, γραφείο στην Κρακοβία.",
+    "seoDesc": "Επικοινωνήστε με την QUEEN Fashion Group: αιτήματα χονδρικής, σύμβουλοι για την πολωνική, τη γερμανική και την ιταλική αγορά, γραφείο στην Κρακοβία.",
     "name": "Όνομα *",
     "salon": "Κατάστημα ή εταιρεία *",
     "email": "E-mail *",
     "phone": "Τηλέφωνο",
     "country": "Χώρα *",
-    "brandsLegend": "Brands που σας ενδιαφέρουν",
+    "brandsLegend": "Μάρκες που σας ενδιαφέρουν",
     "message": "Μήνυμα",
     "consent": "Συναινώ στην επεξεργασία των προσωπικών μου δεδομένων για την απάντηση σε αυτό το αίτημα, όπως περιγράφεται στην {link}. *",
     "consentLink": "πολιτική απορρήτου",
@@ -3430,7 +3430,7 @@
     "sendByEmail": "Αποστολή με e-mail",
     "sendByWhatsApp": "Αποστολή μέσω WhatsApp",
     "browse": "Δείτε τον κατάλογο",
-    "stripAria": "Νυφικά από τα brands μας",
+    "stripAria": "Νυφικά από τις μάρκες μας",
     "errName": "Παρακαλούμε εισαγάγετε το όνομά σας.",
     "errSalon": "Παρακαλούμε εισαγάγετε το κατάστημα ή την εταιρεία σας.",
     "errEmail": "Παρακαλούμε εισαγάγετε το e-mail σας.",
@@ -3443,7 +3443,7 @@
     "mailCountry": "Χώρα",
     "mailEmail": "E-mail",
     "mailPhone": "Τηλέφωνο",
-    "mailBrands": "Brands",
+    "mailBrands": "Μάρκες",
     "priceRequest": "Αίτημα τιμής: {model}"
    },
    "blog": {
@@ -3543,36 +3543,36 @@
     }
    ],
    "nav": {
-    "megaText": "Επτά brands νυφικών από έναν κατασκευαστή — το καθένα με τον δικό του χαρακτήρα, όλα με το ίδιο πρότυπο ποιότητας.",
+    "megaText": "Επτά μάρκες νυφικών από έναν κατασκευαστή — η καθεμία με τον δικό της χαρακτήρα, όλες με το ίδιο πρότυπο ποιότητας.",
     "featureTitle": "Νέα συλλογή — Queen 2027",
-    "footerTagline": "Χειροποίητα νυφικά απευθείας από τον κατασκευαστή, για νυφικά καταστήματα σε όλο τον κόσμο."
+    "footerTagline": "Χειροποίητα νυφικά απευθείας από τον κατασκευαστή, για νυφικά καταστήματα σε 18 χώρες."
    },
    "home": {
     "seoTitle": "QUEEN Fashion Group — Νυφικά χονδρική από τον κατασκευαστή",
-    "seoDescription": "Νυφικά χονδρική απευθείας από τον κατασκευαστή: επτά brands, χειροποίητα στη δική μας παραγωγή, για νυφικά καταστήματα σε 18 χώρες.",
+    "seoDescription": "Νυφικά χονδρική απευθείας από τον κατασκευαστή: επτά μάρκες χειροποίητων νυφικών από τη δική μας παραγωγή, για νυφικά καταστήματα σε 18 χώρες.",
     "hero": {
      "label": "QUEEN Fashion Group",
-     "title": "Επτά brands νυφικών, ένας οίκος μόδας",
+     "title": "Επτά μάρκες νυφικών, ένας οίκος μόδας",
      "text": "Χειροποίητα νυφικά απευθείας από τον κατασκευαστή, με χονδρική διάθεση σε νυφικά καταστήματα σε 18 χώρες.",
      "button": "Γίνετε συνεργάτης",
-     "link": "Ανακαλύψτε τα brands μας"
+     "link": "Ανακαλύψτε τις μάρκες μας"
     },
     "about": {
      "label": "Ο όμιλος",
      "title": "Ένα ατελιέ με ιστορία",
      "texts": [
-      "Η QUEEN Fashion Group φέρνει κάτω από την ίδια στέγη επτά brands νυφικών — από τη χαρακτηριστική σειρά QUEEN έως νεότερες ετικέτες με το δικό τους ύφος.",
-      "Κάθε νυφικό κατασκευάζεται στο χέρι στη δική μας παραγωγή, όπου κάθε στάδιο ελέγχεται, από την επιλογή του υφάσματος έως την τελική διακόσμηση. Προμηθεύουμε νυφικά καταστήματα, μπουτίκ και showrooms σε όλη την Ευρώπη και παρουσιάζουμε τις συλλογές μας στις Barcelona Bridal Fashion Week, Bridal Fashion Warsaw και Fiera Milano."
+      "Η QUEEN Fashion Group φέρνει κάτω από την ίδια στέγη επτά μάρκες νυφικών — από τη χαρακτηριστική σειρά QUEEN έως νεότερες ετικέτες με το δικό τους ύφος.",
+      "Κάθε νυφικό κατασκευάζεται στο χέρι στη δική μας παραγωγή, όπου κάθε στάδιο ελέγχεται, από την επιλογή του υφάσματος έως την τελική διακόσμηση. Προμηθεύουμε νυφικά καταστήματα, μπουτίκ και showrooms σε 18 χώρες και παρουσιάζουμε τις συλλογές μας στις Barcelona Bridal Fashion Week, Bridal Fashion Warsaw και Fiera Milano."
      ],
      "stats": [
       {
-       "label": "brands νυφικών"
+       "label": "μάρκες νυφικών"
       },
       {
        "label": "χώρες"
       },
       {
-       "label": "νυφικά ελάχιστη παραγγελία"
+       "label": "νυφικά στην ελάχιστη παραγγελία"
       },
       {
        "label": "εβδομάδες παραγωγής"
@@ -3580,11 +3580,11 @@
      ]
     },
     "brands": {
-     "label": "Τα brands μας",
+     "label": "Οι μάρκες μας",
      "title": "Επτά ονόματα, ένα πρότυπο",
-     "text": "Κάθε brand έχει τον δικό του χαρακτήρα και τη δική του νύφη. Επιλέξτε όσα ταιριάζουν στο κατάστημά σας ή συνδυάστε περισσότερα σε μία παραγγελία.",
-     "ctaTitle": "Ένας προμηθευτής, επτά brands",
-     "ctaText": "Ένας manager, μία παραγγελία και μία αποστολή για όλα τα brands που επιλέγετε."
+     "text": "Κάθε μάρκα έχει τον δικό της χαρακτήρα και τη δική της νύφη. Επιλέξτε όσες ταιριάζουν στο κατάστημά σας ή συνδυάστε περισσότερες σε μία παραγγελία.",
+     "ctaTitle": "Ένας προμηθευτής, επτά μάρκες",
+     "ctaText": "Ένας σύμβουλος, μία παραγγελία και μία αποστολή για όλες τις μάρκες που επιλέγετε."
     },
     "benefits": {
      "label": "Για συνεργάτες χονδρικής",
@@ -3595,7 +3595,7 @@
        "text": "Κάθε στάδιο παραγωγής ελέγχεται, από το ύφασμα έως την τελική διακόσμηση."
       },
       {
-       "title": "Επτά brands, ένας προμηθευτής",
+       "title": "Επτά μάρκες, ένας προμηθευτής",
        "text": "Διαφορετικές νύφες και κατηγορίες τιμών με έναν συνεργάτη και μία αποστολή."
       },
       {
@@ -3608,7 +3608,7 @@
       },
       {
        "title": "Παραγγελίες κάθε μεγέθους",
-       "text": "Μεγάλες χονδρικές και μικρές παραγγελίες, με γρήγορη αποστολή παγκοσμίως."
+       "text": "Μεγάλες χονδρικές και μικρές παραγγελίες, με γρήγορη αποστολή στους συνεργάτες μας σε 18 χώρες."
       },
       {
        "title": "Υποστήριξη marketing",
@@ -3617,7 +3617,7 @@
      ]
     },
     "collections": {
-     "label": "Συλλογές των brands",
+     "label": "Συλλογές των μαρκών",
      "title": "Ανακαλύψτε τις συλλογές",
      "tabs": {
       "queen": [
@@ -3626,7 +3626,7 @@
         "caption": "Queen 2027 · 2752"
        },
        {
-        "alt": "QUEEN — δαντελένιο γοργονέ νυφικό με μακριά μανίκια και ουρά cathedral",
+        "alt": "QUEEN — δαντελένιο γοργονέ νυφικό με μακριά μανίκια και ουρά καθεδρικού τύπου",
         "caption": "Queen"
        },
        {
@@ -3682,8 +3682,8 @@
        "text": "Προσαρμόστε μανίκια, μήκος, ουρά ή χρώμα των μοντέλων του καταλόγου, με επεξεργασία για το απαιτούμενο μέγεθος."
       },
       {
-       "title": "Manager στη γλώσσα σας",
-       "text": "Προσωπικοί managers για την πολωνική, τη γερμανική και την ιταλική αγορά σας συμβουλεύουν για γκάμα, πληρωμή και παράδοση."
+       "title": "Σύμβουλος στη γλώσσα σας",
+       "text": "Προσωπικοί σύμβουλοι για την πολωνική, τη γερμανική και την ιταλική αγορά σας καθοδηγούν σε γκάμα, πληρωμή και παράδοση."
       },
       {
        "title": "Χώρος συνεργατών",
@@ -3693,24 +3693,24 @@
     },
     "banner": {
      "label": "Συνεργασία χονδρικής",
-     "title": "Φέρτε τα brands μας στο κατάστημά σας",
-     "text": "Ζητήστε τον τιμοκατάλογο χονδρικής και τους καταλόγους. Ένας manager θα σας απαντήσει εντός μίας εργάσιμης ημέρας.",
+     "title": "Φέρτε τις μάρκες μας στο κατάστημά σας",
+     "text": "Ζητήστε τον τιμοκατάλογο χονδρικής και τους καταλόγους. Ένας σύμβουλος θα σας απαντήσει εντός μίας εργάσιμης ημέρας.",
      "button": "Ζητήστε τιμοκατάλογο"
     }
    },
    "cta": {
-    "title": "Φέρτε τα brands μας στο κατάστημά σας",
-    "text": "Ζητήστε τον τιμοκατάλογο χονδρικής και το lookbook. Ένας manager θα σας απαντήσει εντός μίας εργάσιμης ημέρας.",
+    "title": "Φέρτε τις μάρκες μας στο κατάστημά σας",
+    "text": "Ζητήστε τον τιμοκατάλογο χονδρικής και το lookbook. Ένας σύμβουλος θα σας απαντήσει εντός μίας εργάσιμης ημέρας.",
     "button": "Ζητήστε τιμοκατάλογο",
     "brandTitle": "Φέρτε το {brand} στο κατάστημά σας"
    },
    "brandsPage": {
-    "title": "Τα brands μας",
-    "text": "Επτά brands νυφικών από έναν κατασκευαστή — το καθένα με τον δικό του χαρακτήρα, όλα χειροποίητα με το ίδιο πρότυπο ποιότητας.",
+    "title": "Οι μάρκες μας",
+    "text": "Επτά μάρκες νυφικών από έναν κατασκευαστή — η καθεμία με τον δικό της χαρακτήρα, όλα τα νυφικά χειροποίητα με το ίδιο πρότυπο ποιότητας.",
     "nextTitle": "Έρχονται σύντομα",
-    "nextText": "Νέα brands του ομίλου. Οι συλλογές φωτογραφίζονται — στο μεταξύ, ζητήστε το lookbook από έναν manager.",
-    "ctaTitle": "Ένας προμηθευτής, επτά brands",
-    "ctaText": "Ένας manager, μία παραγγελία και μία αποστολή για όλα τα brands που επιλέγετε. Συνδυάστε περισσότερα brands σε μία παραγγελία."
+    "nextText": "Νέες μάρκες του ομίλου. Οι συλλογές φωτογραφίζονται — στο μεταξύ, ζητήστε το lookbook από έναν σύμβουλο.",
+    "ctaTitle": "Ένας προμηθευτής, επτά μάρκες",
+    "ctaText": "Ένας σύμβουλος, μία παραγγελία και μία αποστολή για όλες τις μάρκες που επιλέγετε. Συνδυάστε περισσότερες μάρκες σε μία παραγγελία."
    },
    "about": {
     "hero": {
@@ -3719,11 +3719,11 @@
      "text": "Χειροποίητα νυφικά απευθείας από τον κατασκευαστή, για νυφικά καταστήματα σε 18 χώρες."
     },
     "story": {
-     "title": "Επτά brands νυφικών κάτω από την ίδια στέγη, στη δική μας παραγωγή",
+     "title": "Επτά μάρκες νυφικών κάτω από την ίδια στέγη, στη δική μας παραγωγή",
      "texts": [
-      "Η QUEEN Fashion Group γεννήθηκε από το QUEEN — ένα brand νυφικών γνωστό για τα δομημένα κορσέ μπούστα, τη λεπτή δαντέλα και τις μακριές ουρές. Σήμερα ο όμιλος ενώνει επτά brands, από τη χαρακτηριστική σειρά QUEEN έως νεότερες ετικέτες με το δικό τους ύφος.",
+      "Η QUEEN Fashion Group γεννήθηκε από το QUEEN — μια μάρκα νυφικών γνωστή για τα δομημένα κορσέ μπούστα, τη λεπτή δαντέλα και τις μακριές ουρές. Σήμερα ο όμιλος ενώνει επτά μάρκες, από τη χαρακτηριστική σειρά QUEEN έως νεότερες ετικέτες με το δικό τους ύφος.",
       "Συνεργαζόμαστε με ιδιοκτήτες νυφικών καταστημάτων, μπουτίκ και showrooms. Οι συνεργάτες παραγγέλνουν από τους καταλόγους μας ή ζητούν αποκλειστική ατομική ραφή, και αναλαμβάνουμε τόσο μεγάλες χονδρικές όσο και μικρές παραγγελίες.",
-      "Οι managers μας βοηθούν κάθε κατάστημα να προσανατολιστεί στη γκάμα: ποια μοντέλα και χρώματα έχουν ζήτηση αυτή τη σεζόν και ποιος τρόπος πληρωμής και παράδοσης του ταιριάζει καλύτερα."
+      "Οι σύμβουλοί μας βοηθούν κάθε κατάστημα να προσανατολιστεί στη γκάμα: ποια μοντέλα και χρώματα έχουν ζήτηση αυτή τη σεζόν και ποιος τρόπος πληρωμής και παράδοσης του ταιριάζει καλύτερα."
      ]
     },
     "craft": {
@@ -3765,30 +3765,30 @@
       },
       {
        "title": "Προσεγμένη εξυπηρέτηση",
-       "text": "Οι managers απαντούν αναλυτικά σε κάθε ερώτηση και συντονίζουν προσεκτικά κάθε αποστολή."
+       "text": "Οι σύμβουλοί μας απαντούν αναλυτικά σε κάθε ερώτηση και συντονίζουν προσεκτικά κάθε αποστολή."
       },
       {
        "title": "Στην ώρα του",
-       "text": "Γρήγορη παραγωγή για παραγγελίες κάθε όγκου και ταχεία αποστολή σε όλο τον κόσμο."
+       "text": "Γρήγορη παραγωγή για παραγγελίες κάθε όγκου και ταχεία αποστολή στους συνεργάτες μας σε 18 χώρες."
       }
      ]
     },
-    "groupTitle": "Τα brands του ομίλου",
+    "groupTitle": "Οι μάρκες του ομίλου",
     "eventsTitle": "Πού θα μας βρείτε",
     "eventsText": "Παρουσιάζουμε τις συλλογές μας στις κορυφαίες εκθέσεις νυφικών της Ευρώπης."
    },
    "partners": {
     "title": "Συνεργασία χονδρικής",
-    "text": "Βοηθούμε τους ιδιοκτήτες νυφικών καταστημάτων, μπουτίκ και showrooms να διαμορφώσουν τη γκάμα τους με χειροποίητα νυφικά από επτά brands.",
+    "text": "Βοηθούμε τους ιδιοκτήτες νυφικών καταστημάτων, μπουτίκ και showrooms να διαμορφώσουν τη γκάμα τους με χειροποίητα νυφικά από επτά μάρκες.",
     "stepsTitle": "Πώς λειτουργεί η συνεργασία",
     "steps": [
      {
       "title": "Στείλτε αίτημα",
-      "text": "Αφήστε τα στοιχεία σας στη φόρμα ή καλέστε τον manager της αγοράς σας."
+      "text": "Αφήστε τα στοιχεία σας στη φόρμα ή καλέστε τον σύμβουλο της αγοράς σας."
      },
      {
       "title": "Λάβετε τον τιμοκατάλογο",
-      "text": "Σας στέλνουμε τον τιμοκατάλογο χονδρικής και τα lookbooks των brands που επιλέγετε."
+      "text": "Σας στέλνουμε τον τιμοκατάλογο χονδρικής και τα lookbooks των μαρκών που επιλέγετε."
      },
      {
       "title": "Κάντε την παραγγελία",
@@ -3810,7 +3810,7 @@
     "benefits": [
      {
       "title": "Αποδοτική εφοδιαστική αλυσίδα",
-      "text": "Ένας manager και μία αποστολή για όλα τα brands της παραγγελίας σας."
+      "text": "Ένας σύμβουλος και μία αποστολή για όλες τις μάρκες της παραγγελίας σας."
      },
      {
       "title": "Ευνοϊκές τιμές",
@@ -3848,8 +3848,8 @@
       "text": "Προσαρμόστε μανίκια, μήκος, ουρά ή χρώμα των μοντέλων του καταλόγου, με επεξεργασία για το απαιτούμενο μέγεθος."
      },
      {
-      "title": "Manager στη γλώσσα σας",
-      "text": "Προσωπικοί managers για την πολωνική, τη γερμανική και την ιταλική αγορά σας συμβουλεύουν για γκάμα, πληρωμή και παράδοση."
+      "title": "Σύμβουλος στη γλώσσα σας",
+      "text": "Προσωπικοί σύμβουλοι για την πολωνική, τη γερμανική και την ιταλική αγορά σας καθοδηγούν σε γκάμα, πληρωμή και παράδοση."
      },
      {
       "title": "Χώρος συνεργατών",
@@ -3860,7 +3860,7 @@
     "faq": [
      {
       "q": "Ποια είναι η ελάχιστη παραγγελία;",
-      "a": "Πέντε νυφικά από νέα συλλογή. Μπορείτε να συνδυάσετε μοντέλα και brands σε μία παραγγελία."
+      "a": "Πέντε νυφικά από νέα συλλογή. Μπορείτε να συνδυάσετε μοντέλα και μάρκες σε μία παραγγελία."
      },
      {
       "q": "Πόσο διαρκεί η παραγωγή;",
@@ -3884,15 +3884,15 @@
      },
      {
       "q": "Πώς μπορώ να δω τις τιμές;",
-      "a": "Οι τιμές δίνονται κατόπιν αιτήματος. Στείλτε τη φόρμα και ένας manager θα σας στείλει τον τιμοκατάλογο εντός μίας εργάσιμης ημέρας."
+      "a": "Οι τιμές δίνονται κατόπιν αιτήματος. Στείλτε τη φόρμα και ένας σύμβουλος θα σας στείλει τον τιμοκατάλογο εντός μίας εργάσιμης ημέρας."
      }
     ],
     "ctaTitle": "Ξεκινήστε τη συνεργασία μαζί μας",
-    "ctaText": "Αφήστε ένα αίτημα και ένας manager θα σας στείλει τον τιμοκατάλογο και τα lookbooks εντός μίας εργάσιμης ημέρας."
+    "ctaText": "Αφήστε ένα αίτημα και ένας σύμβουλος θα σας στείλει τον τιμοκατάλογο και τα lookbooks εντός μίας εργάσιμης ημέρας."
    },
    "contactPage": {
     "title": "Επικοινωνία",
-    "text": "Αφήστε ένα αίτημα ή καλέστε τον manager της αγοράς σας. Απαντάμε εντός μίας εργάσιμης ημέρας.",
+    "text": "Αφήστε ένα αίτημα ή καλέστε τον σύμβουλο της αγοράς σας. Απαντάμε εντός μίας εργάσιμης ημέρας.",
     "formTitle": "Αίτημα χονδρικής",
     "formText": "Τιμοκατάλογος και lookbooks κατόπιν αιτήματος. Τα πεδία με * είναι υποχρεωτικά."
    },
@@ -3909,7 +3909,7 @@
      },
      {
       "title": "Ποια δεδομένα συλλέγουμε",
-      "text": "Όταν στέλνετε αίτημα χονδρικής, λαμβάνουμε τα δεδομένα που εισάγετε στη φόρμα: το όνομά σας, την επωνυμία του καταστήματος ή της εταιρείας σας, τη διεύθυνση e-mail, τον αριθμό τηλεφώνου, τη χώρα, τα brands που σας ενδιαφέρουν και το μήνυμά σας. Όταν καλείτε ή γράφετε σε έναν manager, λαμβάνουμε τα δεδομένα που μοιράζεστε σε αυτή την επικοινωνία."
+      "text": "Όταν στέλνετε αίτημα χονδρικής, λαμβάνουμε τα δεδομένα που εισάγετε στη φόρμα: το όνομά σας, την επωνυμία του καταστήματος ή της εταιρείας σας, τη διεύθυνση e-mail, τον αριθμό τηλεφώνου, τη χώρα, τις μάρκες που σας ενδιαφέρουν και το μήνυμά σας. Όταν καλείτε ή γράφετε σε έναν σύμβουλο, λαμβάνουμε τα δεδομένα που μοιράζεστε σε αυτή την επικοινωνία."
      },
      {
       "title": "Για ποιο σκοπό τα χρησιμοποιούμε",
@@ -3917,7 +3917,7 @@
      },
      {
       "title": "Ποιοι τα λαμβάνουν",
-      "text": "Τα δεδομένα σας είναι διαθέσιμα στους managers μας. Ενδέχεται να τα κοινοποιήσουμε σε παρόχους που μας βοηθούν στη λειτουργία της επιχείρησής μας — υπηρεσίες e-mail και φιλοξενίας, σύστημα διαχείρισης πελατειακών σχέσεων και εταιρείες μεταφορών, όπως η DPD, για την αποστολή παραγγελιών. Δεν πωλούμε τα δεδομένα σας."
+      "text": "Τα δεδομένα σας είναι διαθέσιμα στους συμβούλους μας. Ενδέχεται να τα κοινοποιήσουμε σε παρόχους που μας βοηθούν στη λειτουργία της επιχείρησής μας — υπηρεσίες e-mail και φιλοξενίας, σύστημα διαχείρισης πελατειακών σχέσεων και εταιρείες μεταφορών, όπως η DPD, για την αποστολή παραγγελιών. Δεν πωλούμε τα δεδομένα σας."
      },
      {
       "title": "Πόσο καιρό τα διατηρούμε",
@@ -3937,9 +3937,9 @@
   "brands": {
    "queen": {
     "tagline": "Διαχρονική κομψότητα και θηλυκή φινέτσα",
-    "intro": "Το χαρακτηριστικό brand της QUEEN Fashion Group — κορσέ μπούστα, δαντέλα και μακριές ουρές, χειροποίητα στη δική μας παραγωγή.",
+    "intro": "Η χαρακτηριστική μάρκα της QUEEN Fashion Group — κορσέ μπούστα, δαντέλα και μακριές ουρές, χειροποίητα στη δική μας παραγωγή.",
     "about": [
-     "Το QUEEN είναι η σειρά με την οποία ξεκίνησε ο όμιλος και εξακολουθεί να θέτει το πρότυπο για κάθε άλλο brand. Κάθε νυφικό χτίζεται γύρω από ένα δομημένο κορσέ μπούστο που κρατά το σχήμα του, με φινίρισμα από δαντελένιες απλικέ, κέντημα με χάντρες ή καθαρό σατέν.",
+     "Το QUEEN είναι η σειρά με την οποία ξεκίνησε ο όμιλος και εξακολουθεί να θέτει το πρότυπο για κάθε άλλη μάρκα. Κάθε νυφικό χτίζεται γύρω από ένα δομημένο κορσέ μπούστο που κρατά το σχήμα του, με φινίρισμα από δαντελένιες απλικέ, κέντημα με χάντρες ή καθαρό σατέν.",
      "Νέες συλλογές κυκλοφορούν κάθε σεζόν. Η Queen 2027 είναι η πιο πρόσφατη, ενώ οι Paradise και Floria παραμένουν στη σειρά ως δοκιμασμένα best-sellers για τα συνεργαζόμενα καταστήματα."
     ],
     "coverAlt": "QUEEN — μοντέλο 2744, δαντελένιο γοργονέ νυφικό με αποσπώμενα μανίκια"
@@ -3998,7 +3998,7 @@
     "title": "Το ντεμπούτο μας στην Barcelona Bridal Fashion Week",
     "date": "2025",
     "tag": "Εβδομάδα μόδας",
-    "lead": "Η Queen Wedding Dresses έκανε το ντεμπούτο της στην κορυφαία Barcelona Bridal Fashion Week 2025, απέκτησε νέους πελάτες στην Ισπανία και διεύρυνε το δίκτυό της σε 18 χώρες παγκοσμίως.",
+    "lead": "Η QUEEN Fashion Group έκανε το ντεμπούτο της στην κορυφαία Barcelona Bridal Fashion Week 2025, απέκτησε νέους πελάτες στην Ισπανία και διεύρυνε το δίκτυό της σε 18 χώρες.",
     "body": [
      "Η Barcelona Bridal Fashion Week είναι από τα σημαντικότερα ραντεβού του νυφικού ημερολογίου. Αγοραστές από καταστήματα της Ευρώπης και όχι μόνο έρχονται εδώ για να δουν πρώτοι τη νέα σεζόν και να γνωρίσουν τους κατασκευαστές πίσω από αυτήν.",
      "Για το QUEEN ήταν η πρώτη φορά σε αυτή τη σκηνή. Η ομάδα μας παρουσίασε τις νεότερες συλλογές στο περίπτερο, και οι αγοραστές είδαν τα νυφικά από κοντά — την κατασκευή του κορσέ, τη δαντέλα και το φινίρισμα που χαρακτηρίζουν τη χειροποίητη παραγωγή μας.",
@@ -4009,11 +4009,11 @@
     "title": "Bridal Fashion Warsaw 2025",
     "date": "17–18 Μαΐου 2025",
     "tag": "Έκθεση",
-    "lead": "Στις 17–18 Μαΐου η Queen Wedding Dresses συμμετείχε στην Bridal Fashion Warsaw 2025. Το περίπτερό μας ήταν γεμάτο Πολωνούς πελάτες και τις δύο ημέρες.",
+    "lead": "Στις 17–18 Μαΐου η QUEEN Fashion Group συμμετείχε στην Bridal Fashion Warsaw 2025. Το περίπτερό μας ήταν γεμάτο Πολωνούς πελάτες και τις δύο ημέρες.",
     "body": [
      "Η Πολωνία είναι μία από τις βασικές μας αγορές, και η Bridal Fashion Warsaw είναι το σημείο όπου συναντάμε από κοντά πολλούς από τους συνεργάτες μας. Επί δύο ημέρες το περίπτερο είχε κίνηση από το άνοιγμα έως το κλείσιμο.",
      "Τη μεγαλύτερη προσοχή συγκέντρωσε η συλλογή 2026. Ιδιοκτήτες καταστημάτων ήρθαν να δουν τις νέες γραμμές, να συζητήσουν τη γκάμα για την επόμενη σεζόν και να συμφωνήσουν τις πρώτες παραγγελίες.",
-     "Δεκάδες νέες συνεργασίες επιβεβαιώθηκαν κατά τη διάρκεια της έκθεσης — σαφής ένδειξη της ισχυρής μας θέσης στην πολωνική αγορά. Οι πολωνόφωνοι managers μας συνεχίζουν την επικοινωνία με κάθε κατάστημα που γνωρίσαμε."
+     "Δεκάδες νέες συνεργασίες επιβεβαιώθηκαν κατά τη διάρκεια της έκθεσης — σαφής ένδειξη της ισχυρής μας θέσης στην πολωνική αγορά. Οι πολωνόφωνοι σύμβουλοί μας συνεχίζουν την επικοινωνία με κάθε κατάστημα που γνωρίσαμε."
     ]
    },
    "fiera-milano": {
@@ -4022,9 +4022,9 @@
     "tag": "Έκθεση",
     "lead": "Η ομάδα του QUEEN παρουσίασε τις συλλογές στο δικό μας περίπτερο στη Fiera Milano, συναντώντας αγοραστές από την Ιταλία και όλη την Ευρώπη.",
     "body": [
-     "Το Μιλάνο είναι το φυσικό σημείο συνάντησης ενός brand νυφικών με την αγορά: η πόλη δίνει τον τόνο στη μόδα, και οι εκθέσεις της συγκεντρώνουν αγοραστές που αναζητούν ποιότητα και σχεδιασμό.",
+     "Το Μιλάνο είναι το φυσικό σημείο συνάντησης μιας μάρκας νυφικών με την αγορά: η πόλη δίνει τον τόνο στη μόδα, και οι εκθέσεις της συγκεντρώνουν αγοραστές που αναζητούν ποιότητα και σχεδιασμό.",
      "Στο περίπτερο παρουσιάσαμε νυφικά από τις τρέχουσες συλλογές μας και συζητήσαμε με καταστήματα για τις πελάτισσές τους, τα στιλ που έχουν ζήτηση και τους όρους συνεργασίας.",
-     "Για τους Ιταλούς συνεργάτες μας διαθέτουμε αποκλειστικό manager που παρέχει συμβουλές στα ιταλικά για τη γκάμα, την πληρωμή και την παράδοση. Αν δεν μας συναντήσατε στο Μιλάνο, επικοινωνήστε μαζί μας και θα σας στείλουμε το lookbook και τον τιμοκατάλογο."
+     "Για τους Ιταλούς συνεργάτες μας διαθέτουμε αποκλειστικό σύμβουλο που παρέχει συμβουλές στα ιταλικά για τη γκάμα, την πληρωμή και την παράδοση. Αν δεν μας συναντήσατε στο Μιλάνο, επικοινωνήστε μαζί μας και θα σας στείλουμε το lookbook και τον τιμοκατάλογο."
     ]
    }
   }
