@@ -3,6 +3,9 @@
     "api/publish.mjs": { "maxDuration": 60 },
     "api/upload.mjs": { "maxDuration": 30 }
   },
+  "redirects": [
+    { "source": "/:lang(pl|de|ru|it|el)?/blog/:post(barcelona-bridal-fashion-week|bridal-fashion-warsaw)-2025/:rest*", "destination": "/:lang/blog/:post-2026/", "permanent": true }
+  ],
   "headers": [
     { "source": "/admin/(.*)", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },
     { "source": "/admin", "headers": [{ "key": "X-Robots-Tag", "value": "noindex, nofollow" }] },

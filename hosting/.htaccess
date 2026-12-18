@@ -25,6 +25,9 @@ AddType video/mp4 .mp4
   RewriteCond %{REQUEST_URI} !^/\.well-known/
   RewriteRule (^|/)\. - [F,L]
 
+  # Blog posts moved from their 2025 addresses (all languages)
+  RewriteRule ^((?:[a-z]{2}/)?)blog/(barcelona-bridal-fashion-week|bridal-fashion-warsaw)-2025(/.*)?$ /$1blog/$2-2026/ [R=301,L]
+
   # The contact form posts to /api/lead
   RewriteRule ^api/lead/?$ api/lead.php [L,QSA]
 </IfModule>
